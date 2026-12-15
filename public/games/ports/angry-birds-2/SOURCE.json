@@ -1,0 +1,83 @@
+{
+  "repo": "https://github.com/NaoTomori1/AngryBirds2",
+  "commit": "6ba66b34c4505754d8b6b30582939a72e8d04243",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/index.html"
+    },
+    {
+      "file": "Build/UnityLoader.js",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/UnityLoader.js"
+    },
+    {
+      "file": "Build/angry.json",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/angry.json"
+    },
+    {
+      "file": "Build/angry.wasm.framework.unityweb",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/angry.wasm.framework.unityweb"
+    },
+    {
+      "file": "Build/angry.data.unityweb00",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/angry.data.unityweb00"
+    },
+    {
+      "file": "Build/angry.data.unityweb01",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/angry.data.unityweb01"
+    },
+    {
+      "file": "Build/angry.data.unityweb02",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/angry.data.unityweb02"
+    },
+    {
+      "file": "Build/angry.data.unityweb03",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/angry.data.unityweb03"
+    },
+    {
+      "file": "Build/angry.data.unityweb04",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/angry.data.unityweb04"
+    },
+    {
+      "file": "Build/angry.data.unityweb05",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/angry.data.unityweb05"
+    },
+    {
+      "file": "Build/angry.wasm.code.unityweb00",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/angry.wasm.code.unityweb00"
+    },
+    {
+      "file": "Build/angry.wasm.code.unityweb01",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/Build/angry.wasm.code.unityweb01"
+    },
+    {
+      "file": "StreamingAssets/ArenaConfiguration.txt",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/StreamingAssets/ArenaConfiguration.txt"
+    },
+    {
+      "file": "StreamingAssets/BrandedLevelEventSchedule.json",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/StreamingAssets/BrandedLevelEventSchedule.json"
+    },
+    {
+      "file": "StreamingAssets/CrashFilters.txt",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/StreamingAssets/CrashFilters.txt"
+    },
+    {
+      "file": "StreamingAssets/GameMasterData.json",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/StreamingAssets/GameMasterData.json"
+    },
+    {
+      "file": "StreamingAssets/LevelOverrides.txt",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/StreamingAssets/LevelOverrides.txt"
+    },
+    {
+      "file": "StreamingAssets/LoadingTips.txt",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/StreamingAssets/LoadingTips.txt"
+    },
+    {
+      "file": "StreamingAssets/VersionInformation.txt",
+      "source": "https://raw.githubusercontent.com/NaoTomori1/AngryBirds2/6ba66b34c4505754d8b6b30582939a72e8d04243/StreamingAssets/VersionInformation.txt"
+    }
+  ],
+  "localChanges": "Launcher adapted to load installed assets in ZAPLY."
+}

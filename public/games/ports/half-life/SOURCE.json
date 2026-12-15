@@ -1,0 +1,128 @@
+{
+  "game": "half-life",
+  "artifactOrigin": "https://pixelsuft.github.io/hl/",
+  "installedAt": "2026-10-17T15:23:26.416Z",
+  "files": [
+    {
+      "file": "xash.html",
+      "source": "https://pixelsuft.github.io/hl/xash.html"
+    },
+    {
+      "file": "favicon.ico",
+      "source": "https://pixelsuft.github.io/hl/favicon.ico"
+    },
+    {
+      "file": "browserfs.min.js",
+      "source": "https://pixelsuft.github.io/hl/browserfs.min.js"
+    },
+    {
+      "file": "mods.js",
+      "source": "https://pixelsuft.github.io/hl/mods.js"
+    },
+    {
+      "file": "xash.js",
+      "source": "https://pixelsuft.github.io/hl/xash.js"
+    },
+    {
+      "file": "xash.html.mem",
+      "source": "https://pixelsuft.github.io/hl/xash.html.mem"
+    },
+    {
+      "file": "client.js",
+      "source": "https://pixelsuft.github.io/hl/client.js"
+    },
+    {
+      "file": "menu.js",
+      "source": "https://pixelsuft.github.io/hl/menu.js"
+    },
+    {
+      "file": "server.js",
+      "source": "https://pixelsuft.github.io/hl/server.js"
+    },
+    {
+      "file": "halva_en_out/halva_en-2.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-2.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-0.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-0.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-3.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-3.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-4.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-4.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-1.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-1.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-5.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-5.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-7.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-7.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-8.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-8.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-6.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-6.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-9.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-9.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-11.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-11.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-10.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-10.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-13.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-13.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-14.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-14.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-15.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-15.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-12.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-12.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-16.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-16.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-18.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-18.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-17.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-17.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-19.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-19.zip"
+    },
+    {
+      "file": "halva_en_out/halva_en-20.zip",
+      "source": "https://pixelsuft.github.io/hl/halva_en_out/halva_en-20.zip"
+    }
+  ],
+  "integrity": "Final installed file sizes and hashes are in FILES.json; this document records acquisition provenance."
+}

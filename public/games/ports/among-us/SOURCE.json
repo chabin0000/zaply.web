@@ -1,0 +1,29 @@
+{
+  "source": "https://wasm.rip/files/amongus/legacy/",
+  "credit": "Legacy web port by ts",
+  "version": "2019.2.15.1.0",
+  "cover": "https://play.google.com/store/apps/details?id=com.innersloth.spacemafia",
+  "multiplayer": "wss://nostaligafun.pages.dev",
+  "files": [
+    {
+      "file": "Build/AmongUSWebPortByTSProllyFinalBuild9.data.unityweb",
+      "sha256": "3c8acb4b2158d060faa9427992805837673c55c28f2751d44860663e7f9350ab"
+    },
+    {
+      "file": "Build/AmongUSWebPortByTSProllyFinalBuild9.json",
+      "sha256": "1e48c230919fa4b308154d02d54bd10a09052a599313847fa8ba6182363911c6"
+    },
+    {
+      "file": "Build/AmongUSWebPortByTSProllyFinalBuild9.wasm.code.unityweb",
+      "sha256": "c1319a941626d365e4dc79af570644a38ff0745a7e128463dee411514ed78efe"
+    },
+    {
+      "file": "Build/AmongUSWebPortByTSProllyFinalBuild9.wasm.framework.unityweb",
+      "sha256": "82f2cfa5a4243cd7ba61b003691a4fe315eeb222092b4b900e3be3dab7df4414"
+    },
+    {
+      "file": "Build/UnityLoader.js",
+      "sha256": "09cf226e3d59b235f51dceec11eccd0cab4e415a132af33a2eaa3e5354deddd9"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "repo": "https://github.com/web-ports/ac-gamecube",
+  "commit": "02e63512555558da9a4a1db5fc8c7ea7a0baffdc",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/index.html"
+    },
+    {
+      "file": "index.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/index.js"
+    },
+    {
+      "file": "index.wasm",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/index.wasm"
+    },
+    {
+      "file": "index.data",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/index.data"
+    },
+    {
+      "file": "game.iso.part1",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/game.iso.part1"
+    },
+    {
+      "file": "game.iso.part2",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/game.iso.part2"
+    },
+    {
+      "file": "manifest.webmanifest",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/manifest.webmanifest"
+    },
+    {
+      "file": "icon-192.png",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/icon-192.png"
+    },
+    {
+      "file": "nipplejs.min.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/nipplejs.min.js"
+    },
+    {
+      "file": "shell-postfx.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/shell-postfx.js"
+    },
+    {
+      "file": "shell-rom.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/shell-rom.js"
+    },
+    {
+      "file": "shell-saves.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/shell-saves.js"
+    },
+    {
+      "file": "shell-touch.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/shell-touch.js"
+    },
+    {
+      "file": "shell.css",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/shell.css"
+    },
+    {
+      "file": "fonts/fragment-mono-400.woff2",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/fonts/fragment-mono-400.woff2"
+    },
+    {
+      "file": "fonts/work-sans-400.woff2",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/fonts/work-sans-400.woff2"
+    },
+    {
+      "file": "fonts/work-sans-600.woff2",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/fonts/work-sans-600.woff2"
+    },
+    {
+      "file": "shaders/postfx-fs-ascii.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/shaders/postfx-fs-ascii.js"
+    },
+    {
+      "file": "shaders/postfx-fs-crt.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/shaders/postfx-fs-crt.js"
+    },
+    {
+      "file": "shaders/postfx-fs-halftone.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/shaders/postfx-fs-halftone.js"
+    },
+    {
+      "file": "shaders/postfx-fs-lcd.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/shaders/postfx-fs-lcd.js"
+    },
+    {
+      "file": "shaders/postfx-vs.js",
+      "source": "https://raw.githubusercontent.com/web-ports/ac-gamecube/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/shaders/postfx-vs.js"
+    }
+  ],
+  "localChanges": "Launcher adapted to load installed assets in ZAPLY."
+}

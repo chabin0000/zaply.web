@@ -1,0 +1,237 @@
+{
+  "game": "minecraft-26-3",
+  "finalizedAt": "2026-10-18T14:30:43.080Z",
+  "bytes": 292906917,
+  "files": [
+    {
+      "file": "index.html",
+      "bytes": 2419,
+      "sha256": "1cdbc6367dddad9a28c20421b356e97c31d9ad782dd783cec4ffa951969f2ff3"
+    },
+    {
+      "file": "launch.js",
+      "bytes": 1983,
+      "sha256": "1e82aaa3ffbd4176bb17e330143e47908c06468383bbc92f1c84c96a406bd13e"
+    },
+    {
+      "file": "metadata.json",
+      "bytes": 11998,
+      "sha256": "315b06f1e6a1b59ccbc10942b482026168ed657a6a129afdd2d22e1f86e50a85"
+    },
+    {
+      "file": "offline-bootstrap.js",
+      "bytes": 23326,
+      "sha256": "fd17557fb517d754d81b6d34ccddb76265d84797685bba785f06adfa6d6967c5"
+    },
+    {
+      "file": "payload/assets/assets.bin.zpb",
+      "bytes": 11565449,
+      "sha256": "90145d7db7ebc46ecf4f0cb2aa52bf7bae234f7cf290ea656f6906aa1de1da20"
+    },
+    {
+      "file": "payload/assets/assets.idx.zpb",
+      "bytes": 420214,
+      "sha256": "11fdbc2b2356369cf1de3a3a3982e8b846c88f69eabfa0b32bda1a54c1300948"
+    },
+    {
+      "file": "payload/audio/catalog.json.zpb",
+      "bytes": 17884,
+      "sha256": "d6b8a26373adc7e2f31128fe0b46d7f74fc96f93f0273325919a4695d49a01d9"
+    },
+    {
+      "file": "payload/audio/music-optimized.bin.zpb",
+      "bytes": 178593057,
+      "sha256": "49f72d9cbaaef04e58b32f51ad939b31e0dbf20979de892ce2538fbf1d707053"
+    },
+    {
+      "file": "payload/audio/music-optimized.idx.zpb",
+      "bytes": 1501,
+      "sha256": "a6ab2e61245031b76f1d5e0d619e05d0e8b9e54e7f3b0bc78459d3517d117d24"
+    },
+    {
+      "file": "payload/audio/records-optimized.bin.zpb",
+      "bytes": 22834623,
+      "sha256": "01c1d0dcc8247af988684f9bc4699f6f4fa00dac781a6e9f6e146687cbb36841"
+    },
+    {
+      "file": "payload/audio/records-optimized.idx.zpb",
+      "bytes": 453,
+      "sha256": "e9ef5df98a7a6c2184a2e28a98ce0f7b495121008ded33571ccb04389f1d7598"
+    },
+    {
+      "file": "payload/audio/sfx-optimized.bin.zpb",
+      "bytes": 43577439,
+      "sha256": "d8ef380ddfc0a592d5d9e02dd9cba874e96aa1bddc139c6adb3614f8959c9885"
+    },
+    {
+      "file": "payload/audio/sfx-optimized.idx.zpb",
+      "bytes": 57723,
+      "sha256": "b5cf47f6da01612c775b9204c077aea96ce2dcedb8d36c99e5d0e3193b417034"
+    },
+    {
+      "file": "payload/boot-screen.js.zpb",
+      "bytes": 2652,
+      "sha256": "33a25479d85c059f1e48d0b2dcd797fe36401bec795f6122191dc2261299f2ea"
+    },
+    {
+      "file": "payload/browser-aes-cfb8.js.zpb",
+      "bytes": 1606,
+      "sha256": "53dbc2704cc5fff7a83928ae421337b7d110bb5d4ffb62fab0d5f8d7ae9597f8"
+    },
+    {
+      "file": "payload/browser-assets.js.zpb",
+      "bytes": 2106,
+      "sha256": "555d57b9582e7068ecabf730b083878bcadec754f3bb76035e60f68afb37993e"
+    },
+    {
+      "file": "payload/browser-audio.js.zpb",
+      "bytes": 8423,
+      "sha256": "887e9511386baf3407d998216b6df4b96089b11c7eb2aaf0088e799a67455ae4"
+    },
+    {
+      "file": "payload/browser-diagnostics.js.zpb",
+      "bytes": 12838,
+      "sha256": "a2896224066dd0783b84751cd5097f7b92d37b5ebd6407c3b69e16ea29c896f3"
+    },
+    {
+      "file": "payload/browser-gl-state.js.zpb",
+      "bytes": 4616,
+      "sha256": "162f45dbba22b938a6894b3ede95ae7e5a22235326c4b02e6b04f9d437860a1e"
+    },
+    {
+      "file": "payload/browser-goldproxy.js.zpb",
+      "bytes": 6654,
+      "sha256": "5db2115acba896b4f0371bda05be66d32f44c3e0f6ca7b13ea3ad5b001069b17"
+    },
+    {
+      "file": "payload/browser-mesh.js.zpb",
+      "bytes": 2159,
+      "sha256": "3ce342450977f2478dd14315f72ae55be96f832e211d5cd468cd76f3a1342ca9"
+    },
+    {
+      "file": "payload/browser-packs.js.zpb",
+      "bytes": 6282,
+      "sha256": "69d2b8bc00037cc412c057a5e322c59a177c203df243febed1476138fcf2e172"
+    },
+    {
+      "file": "payload/browser-perf.js.zpb",
+      "bytes": 15955,
+      "sha256": "6c0c36ec5baf98e4b2a78432fa7908f9c8bc9674a19a652e169852d80be49ee3"
+    },
+    {
+      "file": "payload/browser-singleplayer.js.zpb",
+      "bytes": 6813,
+      "sha256": "85ca4d08aba4f3a71f34826c807a81e9951e76028ac9bfd31e1128e1fd2beed6"
+    },
+    {
+      "file": "payload/browser-status.js.zpb",
+      "bytes": 4723,
+      "sha256": "002ba4ec98bb9afdb820d2b249a77fd368158ed368cd1be3c6b468342b5dfe29"
+    },
+    {
+      "file": "payload/browser-storage.js.zpb",
+      "bytes": 4162,
+      "sha256": "8abd8fb63d8ace501b26a86e83095b9800f836f20f400e9091a5e4dd1b218cde"
+    },
+    {
+      "file": "payload/browser-ws.js.zpb",
+      "bytes": 2814,
+      "sha256": "5b14fdfeff82b88fb466e6cf0356eaca6c28fe16379ada7d793d338aa7972012"
+    },
+    {
+      "file": "payload/client.js.zpb",
+      "bytes": 3916,
+      "sha256": "5ef0f867c59fbdb30164fe32687c698e6c03d4f224d5ce0ae787d29cdcd22a30"
+    },
+    {
+      "file": "payload/device-check.js.zpb",
+      "bytes": 1070,
+      "sha256": "d6aa58b2140e29efbc26a4a6976b19b22f6f4896f421df2f1bf7e608969cb243"
+    },
+    {
+      "file": "payload/diagnostics-core.js.zpb",
+      "bytes": 14793,
+      "sha256": "358c48e0ef43787329c48866f23b03e74cd32cc5eeaa08431a5a5b21524ea8eb"
+    },
+    {
+      "file": "payload/eagler-config.js.zpb",
+      "bytes": 559,
+      "sha256": "688c838896f2467c250d151f758a5cd9f30d1ba4dcbd00e93af3e5f17100bfda"
+    },
+    {
+      "file": "payload/goldproxy-reconnect.js.zpb",
+      "bytes": 2816,
+      "sha256": "57f121d6560f76b8c987053d8c1ef0271567ae73629a282c70e995ffe87e8354"
+    },
+    {
+      "file": "payload/mesh-worker.js.zpb",
+      "bytes": 13186,
+      "sha256": "252e35dd815923b950018904deb502c07c4d54079d280732f8fc393dbabcd3cd"
+    },
+    {
+      "file": "payload/perf-breakdown-core.js.zpb",
+      "bytes": 8157,
+      "sha256": "40d7709d04e220af783d973fee3b3708141f8701037fc9f4b7bfce1fdbbe3be6"
+    },
+    {
+      "file": "payload/sp/sp-durable.js.zpb",
+      "bytes": 3273,
+      "sha256": "7074a33a005a22bac6ea0ca8ca30f7689c28b091b6de758e4daf1bcfa5930182"
+    },
+    {
+      "file": "payload/sp/sp-host.js.zpb",
+      "bytes": 4737,
+      "sha256": "e8575c394f999bdfee97bfe4863badf39b3411aa7516a7f98af8572ebb414734"
+    },
+    {
+      "file": "payload/sp/sp-local-socket.js.zpb",
+      "bytes": 3248,
+      "sha256": "8db782abc84eb57584e6be67ab06d937a02b2e72f1382c03f9e50ca88bc0e657"
+    },
+    {
+      "file": "payload/sp/src/sp-durable.js.zpb",
+      "bytes": 3273,
+      "sha256": "7074a33a005a22bac6ea0ca8ca30f7689c28b091b6de758e4daf1bcfa5930182"
+    },
+    {
+      "file": "payload/sp/src/sp-local-socket.js.zpb",
+      "bytes": 3248,
+      "sha256": "8db782abc84eb57584e6be67ab06d937a02b2e72f1382c03f9e50ca88bc0e657"
+    },
+    {
+      "file": "payload/sp/src/sp-server-worker.js.zpb",
+      "bytes": 6195,
+      "sha256": "acbfe4af6a4a1a3084381fa35805c9c7671491cf4da576c76c6ff4552dc44f13"
+    },
+    {
+      "file": "payload/sp/src/sp-storage.js.zpb",
+      "bytes": 4323,
+      "sha256": "37c382d78aee5156908edb78b721ac8d1754839cf916c36b463444a7b561a2e6"
+    },
+    {
+      "file": "payload/sp/wasm/eagler26-server.wasm-runtime.js.zpb",
+      "bytes": 10306,
+      "sha256": "161ed375968dfeba724d3c78e22f278142a0e81c8b4ea752347866a3b58549c9"
+    },
+    {
+      "file": "payload/sp/wasm/eagler26-server.wasm.zpb",
+      "bytes": 13888869,
+      "sha256": "afe5b440ce3e381175386c88d76cfd16cbffbf2397f9f3eded31a1e9b6ab8d38"
+    },
+    {
+      "file": "payload/wasm/eaglercraft-26.2-client.wasm-runtime.js.zpb",
+      "bytes": 8830,
+      "sha256": "40134d8278e1720ac2f13e5a795c06d5bb14e422522983ae242a1569b1aada0e"
+    },
+    {
+      "file": "payload/wasm/eaglercraft-26.2-client.wasm.zpb",
+      "bytes": 21723457,
+      "sha256": "f4ec65a2ff1d010bdca2400be7f09440237e5aed1d6c16ebe0c9a6193e961633"
+    },
+    {
+      "file": "SOURCE.json",
+      "bytes": 12789,
+      "sha256": "ce89718068a896fe0c9e622c05a5c613c40c32acb8a5803fdffd3eb9de25e0ad"
+    }
+  ]
+}

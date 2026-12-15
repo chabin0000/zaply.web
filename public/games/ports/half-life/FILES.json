@@ -1,0 +1,67 @@
+{
+  "game": "half-life",
+  "finalizedAt": "2026-10-18T14:30:51.706Z",
+  "bytes": 226744311,
+  "files": [
+    {
+      "file": "browserfs.min.js",
+      "bytes": 248736,
+      "sha256": "283bdb3f6d3492204e8e038d885ad46f4b038595382f628ffdecd6333c6fe977"
+    },
+    {
+      "file": "client.js",
+      "bytes": 867789,
+      "sha256": "5746c8c9094a7e0558fe95d90a25ee414ddc6114cb5ff1f68c4128930ea797bd"
+    },
+    {
+      "file": "favicon.ico",
+      "bytes": 21822,
+      "sha256": "dafe67d57bc5c60d6465b5b81eb09da24d1155b2bc1ce49e0244116ee9a819e0"
+    },
+    {
+      "file": "halva_en.zip",
+      "bytes": 214283501,
+      "sha256": "2b41673fdebf5ffdaf33d1838d7621fafe9182cadaab450709004e1a5fe5e549"
+    },
+    {
+      "file": "index.html",
+      "bytes": 21746,
+      "sha256": "5e1cfa033291a020ec0b5757087a19bf10df7fdd9e6ef8e01b42c2c14480a791"
+    },
+    {
+      "file": "menu.js",
+      "bytes": 717299,
+      "sha256": "584c87c33fe079adb462ab6c92d0a78835a5bf6ffc65136df8ef22adb58ff4cd"
+    },
+    {
+      "file": "mods.js",
+      "bytes": 64,
+      "sha256": "4e529c72369c7409823df137905032d310d64dcb28de4b0d16e5707ea752456f"
+    },
+    {
+      "file": "server.js",
+      "bytes": 3114078,
+      "sha256": "ad5db7f9fcbff8c9ad143ab7e2b8d96a72aaec77818fc963a060ebe2290907c9"
+    },
+    {
+      "file": "SOURCE.json",
+      "bytes": 4025,
+      "sha256": "eb2340e5bf0ce2b48481dc46702e8f86bb88482ce4e45b01936f9cb6098e17b4"
+    },
+    {
+      "file": "xash.html",
+      "bytes": 21774,
+      "sha256": "87a8d5f3de159bb99977fc3ac0f55a230250584a8402aa4d8b76b2f94084ab59"
+    },
+    {
+      "file": "xash.html.mem",
+      "bytes": 408235,
+      "sha256": "faae714931de2b9ef9494067883c9bb0d69ed4610eb74285474bd0661b9318e5"
+    },
+    {
+      "file": "xash.js",
+      "bytes": 7035242,
+      "sha256": "881f4bcc95dad8231be7f46c7092e4994542bb1f4c23bdf15a67bb787d36ab14"
+    }
+  ]
+}

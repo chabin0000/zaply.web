@@ -1,0 +1,35 @@
+{
+  "repo": "https://github.com/Toastiest64/Las-Vegas",
+  "commit": "0878ba695f95b487a7c7180b34947b9b72f17dff",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://raw.githubusercontent.com/Toastiest64/Las-Vegas/0878ba695f95b487a7c7180b34947b9b72f17dff/index.html"
+    },
+    {
+      "file": "README.md",
+      "source": "https://raw.githubusercontent.com/Toastiest64/Las-Vegas/0878ba695f95b487a7c7180b34947b9b72f17dff/README.md"
+    },
+    {
+      "file": "StreamingAssets/UnityServicesProjectConfiguration.json",
+      "source": "https://raw.githubusercontent.com/Toastiest64/Las-Vegas/0878ba695f95b487a7c7180b34947b9b72f17dff/StreamingAssets/UnityServicesProjectConfiguration.json"
+    },
+    {
+      "file": "Build/Las-Vegas.data.unityweb",
+      "source": "https://raw.githubusercontent.com/Toastiest64/Las-Vegas/0878ba695f95b487a7c7180b34947b9b72f17dff/Build/Las-Vegas.data.unityweb"
+    },
+    {
+      "file": "Build/Las-Vegas.framework.js.unityweb",
+      "source": "https://raw.githubusercontent.com/Toastiest64/Las-Vegas/0878ba695f95b487a7c7180b34947b9b72f17dff/Build/Las-Vegas.framework.js.unityweb"
+    },
+    {
+      "file": "Build/Las-Vegas.loader.js",
+      "source": "https://raw.githubusercontent.com/Toastiest64/Las-Vegas/0878ba695f95b487a7c7180b34947b9b72f17dff/Build/Las-Vegas.loader.js"
+    },
+    {
+      "file": "Build/Las-Vegas.wasm.unityweb",
+      "source": "https://raw.githubusercontent.com/Toastiest64/Las-Vegas/0878ba695f95b487a7c7180b34947b9b72f17dff/Build/Las-Vegas.wasm.unityweb"
+    }
+  ],
+  "localChanges": "Launcher adapted to load installed assets in ZAPLY."
+}

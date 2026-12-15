@@ -1,0 +1,96 @@
+{
+  "game": "skate-3",
+  "artifactOrigin": "https://skate.aaddpp.lol/",
+  "installedAt": "2026-10-17T15:23:31.492Z",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://skate.aaddpp.lol/index.html"
+    },
+    {
+      "file": "main.js",
+      "source": "https://skate.aaddpp.lol/main.js?v=335e6b4e7f6b"
+    },
+    {
+      "file": "host.js",
+      "source": "https://skate.aaddpp.lol/host.js?v=335e6b4e7f6b"
+    },
+    {
+      "file": "pack.js",
+      "source": "https://skate.aaddpp.lol/pack.js?v=335e6b4e7f6b"
+    },
+    {
+      "file": "net.js",
+      "source": "https://skate.aaddpp.lol/net.js?v=335e6b4e7f6b"
+    },
+    {
+      "file": "mods.js",
+      "source": "https://skate.aaddpp.lol/mods.js?v=335e6b4e7f6b"
+    },
+    {
+      "file": "mods-worker.js",
+      "source": "https://skate.aaddpp.lol/mods-worker.js"
+    },
+    {
+      "file": "frontend.js",
+      "source": "https://skate.aaddpp.lol/frontend.js?v=335e6b4e7f6b"
+    },
+    {
+      "file": "touch.js",
+      "source": "https://skate.aaddpp.lol/touch.js?v=335e6b4e7f6b"
+    },
+    {
+      "file": "pkg/skate3rust.js",
+      "source": "https://skate.aaddpp.lol/pkg/skate3rust.js"
+    },
+    {
+      "file": "pkg/skate3rust_bg.wasm",
+      "source": "https://skate.aaddpp.lol/pkg/skate3rust_bg.wasm"
+    },
+    {
+      "file": "game-data.zip",
+      "source": "https://gamedata.xposed.wtf/skate3-game-data.zip"
+    },
+    {
+      "file": "skate3-audio.zip",
+      "source": "https://gamedata.xposed.wtf/skate3-audio.zip"
+    },
+    {
+      "file": "skate3-ui.zip",
+      "source": "https://gamedata.xposed.wtf/skate3-ui.zip"
+    },
+    {
+      "file": "skate3-dropper.zip",
+      "source": "https://gamedata.xposed.wtf/skate3-dropper.zip"
+    },
+    {
+      "file": "skate3-game-data-2.zip",
+      "source": "https://gamedata.xposed.wtf/skate3-game-data-2.zip"
+    },
+    {
+      "file": "skate3-game-data-3.zip",
+      "source": "https://gamedata.xposed.wtf/skate3-game-data-3.zip"
+    },
+    {
+      "file": "skate3-game-data-4.zip",
+      "source": "https://gamedata.xposed.wtf/skate3-game-data-4.zip"
+    },
+    {
+      "file": "skate3-game-data-5.zip",
+      "source": "https://gamedata.xposed.wtf/skate3-game-data-5.zip"
+    },
+    {
+      "file": "skate3-game-data-6.zip",
+      "source": "https://gamedata.xposed.wtf/skate3-game-data-6.zip"
+    },
+    {
+      "file": "skate3-game-data-7.zip",
+      "source": "https://gamedata.xposed.wtf/skate3-game-data-7.zip"
+    },
+    {
+      "file": "manifest.json",
+      "source": "ZAPLY static install: custom-server file list is empty; game files are merged from installed ZIP packs"
+    }
+  ],
+  "integrity": "Final installed file sizes and hashes are in FILES.json; this document records acquisition provenance."
+}

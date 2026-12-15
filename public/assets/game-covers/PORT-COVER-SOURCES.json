@@ -1,0 +1,36 @@
+{
+  "angry-birds-2-square.png": {
+    "source": "https://play-lh.googleusercontent.com/XrA1acf-l1YT0jw0QTxWqpJLE_TYSgdGpWE1vrEepFpA2128Zx4to0ARPvKFdhT5vAc0LHHC7xAAwa8aABIFeg=s512",
+    "size": 512
+  },
+  "baldi-birthday-bash-square.png": {
+    "source": "https://basically-games.itch.io/baldis-basics-birthday-bash",
+    "package": "BaldisBasicsBirthdayBash_Android_patched.apk",
+    "file": "res/mipmap-xxxhdpi/app_icon.png",
+    "size": 192
+  },
+  "fnaf-1-square.png": {
+    "source": "https://play-lh.googleusercontent.com/AI5JwVmiXgkAvySoyHcIIsQAZjAsX3C0GfOIeTx6MM2AyGP02DwPlx29IZUi4JzGnpUJJhQYwRnu8rd0IwmMbg=s512",
+    "size": 512
+  },
+  "granny-square.png": {
+    "source": "https://play-lh.googleusercontent.com/P8BbkQ6m0eCYYAx2tXTESBiIDQ2RESsSQp6oD8ZAP35rmEjmaXHMboYT6P807sAnfcuskKTdYbTyH5R0GCFk8Q=s512",
+    "size": 512
+  },
+  "sonic-cd-square.png": {
+    "source": "https://www.gamegrin.com/assets/game/sonic-cd/icon-sega-forever/SEGA-Forever-Sonic-CD-Icon-1539175919.png",
+    "size": 1536
+  },
+  "subway-surfers-las-vegas-square.jpg": {
+    "source": "https://i0.wp.com/img.gamemonetize.com/5hd7v5uvfzkelv86wf2dmlyg92d7a4vg/512x384.jpg?brightness=5&quality=90&resize=512%2C512&strip=all",
+    "size": 512
+  },
+  "/games/ports/animal-crossing/icon-192.png": {
+    "source": "https://github.com/web-ports/ac-gamecube/blob/02e63512555558da9a4a1db5fc8c7ea7a0baffdc/icon-192.png",
+    "size": 192
+  },
+  "/games/ports/buckshot-roulette/buckshot-roulette.icon.png": {
+    "source": "https://github.com/genizy/web-port/blob/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.icon.png",
+    "size": 512
+  }
+}

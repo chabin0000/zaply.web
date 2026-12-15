@@ -1,0 +1,149 @@
+{
+  "repo": "https://github.com/genizy/web-port",
+  "commit": "a8bea5fd11f88e5a9192857f434e299c40efe7e6",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/index.html"
+    },
+    {
+      "file": "main.js",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/main.js"
+    },
+    {
+      "file": "style.css",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/style.css"
+    },
+    {
+      "file": "buckshot-roulette.apple-touch-icon.png",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.apple-touch-icon.png"
+    },
+    {
+      "file": "buckshot-roulette.audio.position.worklet.js",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.audio.position.worklet.js"
+    },
+    {
+      "file": "buckshot-roulette.audio.worklet.js",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.audio.worklet.js"
+    },
+    {
+      "file": "buckshot-roulette.icon.png",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.icon.png"
+    },
+    {
+      "file": "buckshot-roulette.js",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.js"
+    },
+    {
+      "file": "buckshot-roulette.png",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.png"
+    },
+    {
+      "file": "buckshot-roulette.pck.part1",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part1"
+    },
+    {
+      "file": "buckshot-roulette.pck.part2",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part2"
+    },
+    {
+      "file": "buckshot-roulette.pck.part3",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part3"
+    },
+    {
+      "file": "buckshot-roulette.pck.part4",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part4"
+    },
+    {
+      "file": "buckshot-roulette.pck.part5",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part5"
+    },
+    {
+      "file": "buckshot-roulette.pck.part6",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part6"
+    },
+    {
+      "file": "buckshot-roulette.pck.part7",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part7"
+    },
+    {
+      "file": "buckshot-roulette.pck.part8",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part8"
+    },
+    {
+      "file": "buckshot-roulette.pck.part9",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part9"
+    },
+    {
+      "file": "buckshot-roulette.pck.part10",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part10"
+    },
+    {
+      "file": "buckshot-roulette.pck.part11",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part11"
+    },
+    {
+      "file": "buckshot-roulette.pck.part12",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part12"
+    },
+    {
+      "file": "buckshot-roulette.pck.part13",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part13"
+    },
+    {
+      "file": "buckshot-roulette.pck.part14",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part14"
+    },
+    {
+      "file": "buckshot-roulette.pck.part15",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part15"
+    },
+    {
+      "file": "buckshot-roulette.pck.part16",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part16"
+    },
+    {
+      "file": "buckshot-roulette.pck.part17",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.pck.part17"
+    },
+    {
+      "file": "buckshot-roulette.wasm.part1",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.wasm.part1"
+    },
+    {
+      "file": "buckshot-roulette.wasm.part2",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.wasm.part2"
+    },
+    {
+      "file": "buckshot-roulette.wasm.part3",
+      "source": "https://raw.githubusercontent.com/genizy/web-port/a8bea5fd11f88e5a9192857f434e299c40efe7e6/buckshot-roulette/buckshot-roulette.wasm.part3"
+    }
+  ],
+  "localChanges": "Launcher adapted to load installed assets in ZAPLY.",
+  "joinedFiles": {
+    "buckshot-roulette.pck": [
+      "buckshot-roulette.pck.part1",
+      "buckshot-roulette.pck.part2",
+      "buckshot-roulette.pck.part3",
+      "buckshot-roulette.pck.part4",
+      "buckshot-roulette.pck.part5",
+      "buckshot-roulette.pck.part6",
+      "buckshot-roulette.pck.part7",
+      "buckshot-roulette.pck.part8",
+      "buckshot-roulette.pck.part9",
+      "buckshot-roulette.pck.part10",
+      "buckshot-roulette.pck.part11",
+      "buckshot-roulette.pck.part12",
+      "buckshot-roulette.pck.part13",
+      "buckshot-roulette.pck.part14",
+      "buckshot-roulette.pck.part15",
+      "buckshot-roulette.pck.part16",
+      "buckshot-roulette.pck.part17"
+    ],
+    "buckshot-roulette.wasm": [
+      "buckshot-roulette.wasm.part1",
+      "buckshot-roulette.wasm.part2",
+      "buckshot-roulette.wasm.part3"
+    ]
+  }
+}

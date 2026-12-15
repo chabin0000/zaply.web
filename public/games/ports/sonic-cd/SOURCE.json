@@ -1,0 +1,27 @@
+{
+  "repo": "https://github.com/TWS2401/Sonic-CD-WASM",
+  "commit": "f23b349f4a8874236a0f884cb10bb248be1b6081",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://raw.githubusercontent.com/TWS2401/Sonic-CD-WASM/f23b349f4a8874236a0f884cb10bb248be1b6081/index.html"
+    },
+    {
+      "file": "index.js",
+      "source": "https://raw.githubusercontent.com/TWS2401/Sonic-CD-WASM/f23b349f4a8874236a0f884cb10bb248be1b6081/index.js"
+    },
+    {
+      "file": "index.wasm",
+      "source": "https://raw.githubusercontent.com/TWS2401/Sonic-CD-WASM/f23b349f4a8874236a0f884cb10bb248be1b6081/index.wasm"
+    },
+    {
+      "file": "index.data",
+      "source": "https://raw.githubusercontent.com/TWS2401/Sonic-CD-WASM/f23b349f4a8874236a0f884cb10bb248be1b6081/index.data"
+    },
+    {
+      "file": "README.md",
+      "source": "https://raw.githubusercontent.com/TWS2401/Sonic-CD-WASM/f23b349f4a8874236a0f884cb10bb248be1b6081/README.md"
+    }
+  ],
+  "localChanges": "Launcher adapted to load installed assets in ZAPLY."
+}

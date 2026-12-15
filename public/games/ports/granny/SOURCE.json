@@ -1,0 +1,60 @@
+{
+  "repo": "https://github.com/web-ports/granny",
+  "commit": "60c96c26856a76aac5e8aa15fc7310bf0fc01b4e",
+  "localChanges": "The installed launcher loads the pinned Unity build from ZAPLY. The original 29 data parts are served as one payload.",
+  "files": [
+    {
+      "file": "Build/UnityLoader.js",
+      "source": "https://raw.githubusercontent.com/web-ports/granny/60c96c26856a76aac5e8aa15fc7310bf0fc01b4e/Build/UnityLoader.js"
+    },
+    {
+      "file": "Build/GrannyPortButBetter.json",
+      "source": "https://raw.githubusercontent.com/web-ports/granny/60c96c26856a76aac5e8aa15fc7310bf0fc01b4e/Build/GrannyPortButBetter.json"
+    },
+    {
+      "file": "Build/GrannyPortButBetter.data.unityweb",
+      "source": "https://raw.githubusercontent.com/web-ports/granny/60c96c26856a76aac5e8aa15fc7310bf0fc01b4e/Build/GrannyPortButBetter.data.unityweb"
+    },
+    {
+      "file": "Build/GrannyPortButBetter.wasm.code.unityweb",
+      "source": "https://raw.githubusercontent.com/web-ports/granny/60c96c26856a76aac5e8aa15fc7310bf0fc01b4e/Build/GrannyPortButBetter.wasm.code.unityweb"
+    },
+    {
+      "file": "Build/GrannyPortButBetter.wasm.framework.unityweb",
+      "source": "https://raw.githubusercontent.com/web-ports/granny/60c96c26856a76aac5e8aa15fc7310bf0fc01b4e/Build/GrannyPortButBetter.wasm.framework.unityweb"
+    }
+  ],
+  "joinedFiles": {
+    "Build/GrannyPortButBetter.data.unityweb": [
+      "Build/GrannyPortButBetter.data.unityweb.part1",
+      "Build/GrannyPortButBetter.data.unityweb.part2",
+      "Build/GrannyPortButBetter.data.unityweb.part3",
+      "Build/GrannyPortButBetter.data.unityweb.part4",
+      "Build/GrannyPortButBetter.data.unityweb.part5",
+      "Build/GrannyPortButBetter.data.unityweb.part6",
+      "Build/GrannyPortButBetter.data.unityweb.part7",
+      "Build/GrannyPortButBetter.data.unityweb.part8",
+      "Build/GrannyPortButBetter.data.unityweb.part9",
+      "Build/GrannyPortButBetter.data.unityweb.part10",
+      "Build/GrannyPortButBetter.data.unityweb.part11",
+      "Build/GrannyPortButBetter.data.unityweb.part12",
+      "Build/GrannyPortButBetter.data.unityweb.part13",
+      "Build/GrannyPortButBetter.data.unityweb.part14",
+      "Build/GrannyPortButBetter.data.unityweb.part15",
+      "Build/GrannyPortButBetter.data.unityweb.part16",
+      "Build/GrannyPortButBetter.data.unityweb.part17",
+      "Build/GrannyPortButBetter.data.unityweb.part18",
+      "Build/GrannyPortButBetter.data.unityweb.part19",
+      "Build/GrannyPortButBetter.data.unityweb.part20",
+      "Build/GrannyPortButBetter.data.unityweb.part21",
+      "Build/GrannyPortButBetter.data.unityweb.part22",
+      "Build/GrannyPortButBetter.data.unityweb.part23",
+      "Build/GrannyPortButBetter.data.unityweb.part24",
+      "Build/GrannyPortButBetter.data.unityweb.part25",
+      "Build/GrannyPortButBetter.data.unityweb.part26",
+      "Build/GrannyPortButBetter.data.unityweb.part27",
+      "Build/GrannyPortButBetter.data.unityweb.part28",
+      "Build/GrannyPortButBetter.data.unityweb.part29"
+    ]
+  }
+}

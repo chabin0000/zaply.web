@@ -1,0 +1,6 @@
+{
+  "repo": "https://github.com/tripplyons/pokeemerald-3d",
+  "commit": "6fa044ec5e8b948ed764ebdb80e5f2b6ce917e1c",
+  "build": "make wrangler-site",
+  "localChanges": "Removed analytics and made web assets relative to the installed launcher."
+}

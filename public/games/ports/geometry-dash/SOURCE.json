@@ -1,0 +1,89 @@
+{
+  "project": "https://github.com/Ale7208/Geometry-Dash-webport",
+  "version": "2.2081",
+  "assetCommit": "da4efd34873052a7432294a4b7d0ab2c6ddd94ae",
+  "notes": "Unofficial webport. Original credits preserved. Locally installed engine, packaged levels, audio and artwork. Online level search and downloads use the Zaply relay.",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://raw.githubusercontent.com/Ale7208/Geometry-Dash-webport/main/index.html"
+    },
+    {
+      "file": "gd_web.js.br",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.js.br"
+    },
+    {
+      "file": "gd_web.wasm.br",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.wasm.br"
+    },
+    {
+      "file": "gd_web.data.br.part1",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part1"
+    },
+    {
+      "file": "gd_web.data.br.part2",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part2"
+    },
+    {
+      "file": "gd_web.data.br.part3",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part3"
+    },
+    {
+      "file": "gd_web.data.br.part4",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part4"
+    },
+    {
+      "file": "gd_web.data.br.part5",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part5"
+    },
+    {
+      "file": "gd_web.data.br.part6",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part6"
+    },
+    {
+      "file": "gd_web.data.br.part7",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part7"
+    },
+    {
+      "file": "gd_web.data.br.part8",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part8"
+    },
+    {
+      "file": "gd_web.data.br.part9",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part9"
+    },
+    {
+      "file": "gd_web.data.br.part11",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part11"
+    },
+    {
+      "file": "ref/favicon.ico",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/ref/favicon.ico"
+    },
+    {
+      "file": "gd_web.data.br.part10",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part10"
+    },
+    {
+      "file": "gd_web.data.br.part12",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part12"
+    },
+    {
+      "file": "gd_web.data.br.part13",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/gd_web.data.br.part13"
+    },
+    {
+      "file": "ref/load.png",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/ref/load.png"
+    },
+    {
+      "file": "ref/fondo_gd.jpg",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/ref/fondo_gd.jpg"
+    },
+    {
+      "file": "ref/logo.png",
+      "source": "https://raw.githubusercontent.com/Ale7208/geometry-dash-main/da4efd34873052a7432294a4b7d0ab2c6ddd94ae/ref/logo.png"
+    }
+  ],
+  "integrity": "Final installed file sizes and hashes are in FILES.json; this document records acquisition provenance."
+}

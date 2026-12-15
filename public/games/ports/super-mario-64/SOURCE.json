@@ -1,0 +1,52 @@
+{
+  "game": "super-mario-64",
+  "artifactOrigin": "https://notan127.github.io/SM64-PC-Port-WebGL/",
+  "installedAt": "2026-10-17T15:20:17.482Z",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/index.html"
+    },
+    {
+      "file": "style.css",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/style.css"
+    },
+    {
+      "file": "fonts/Mario64.ttf",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/fonts/Mario64.ttf"
+    },
+    {
+      "file": "fonts/Super-Mario-64-DS.ttf",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/fonts/Super-Mario-64-DS.ttf"
+    },
+    {
+      "file": "images/buttons.png",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/images/buttons.png"
+    },
+    {
+      "file": "images/favicon.ico",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/images/favicon.ico"
+    },
+    {
+      "file": "images/SuperMario64.png",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/images/SuperMario64.png"
+    },
+    {
+      "file": "game/sm64.us.f3dex2e.js",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/game/sm64.us.f3dex2e.js"
+    },
+    {
+      "file": "game/sm64.us.f3dex2e.wasm",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/game/sm64.us.f3dex2e.wasm"
+    },
+    {
+      "file": "game/sm64config.txt",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/game/sm64config.txt"
+    },
+    {
+      "file": "game/DynOS.1.0.config.txt",
+      "source": "https://notan127.github.io/SM64-PC-Port-WebGL/game/DynOS.1.0.config.txt"
+    }
+  ],
+  "integrity": "Final installed file sizes and hashes are in FILES.json; this document records acquisition provenance."
+}

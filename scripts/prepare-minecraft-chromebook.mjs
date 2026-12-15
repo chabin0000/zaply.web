@@ -1,0 +1,10 @@
+import {readFile, writeFile, mkdir} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {patchMinecraftRuntime, CHROMEBOOK_RUNTIME} from './lib/minecraft-chromebook.mjs';
+const original = await readFile('public/games/minecraft/classes-u3.js','utf8');
+const patched = patchMinecraftRuntime(original);
+await writeFile('public/games/minecraft/'+CHROMEBOOK_RUNTIME,patched);
+await mkdir('output/chromebook-controls',{recursive:true});
+const sha = text => createHash('sha256').update(text).digest('hex');
+await writeFile('output/chromebook-controls/runtime-build.json',JSON.stringify({original:sha(original),patched:sha(patched),runtime:CHROMEBOOK_RUNTIME,maxWidth:1152,maxHeight:720,renderDistance:2,fpsLimit:30},null,2));
+console.log('Prepared Minecraft Chromebook engine: 1152×720 maximum, 2 chunks, paced 30 FPS.');

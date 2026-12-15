@@ -1,0 +1,8 @@
+{
+  "page": "https://rgc.zone/ports/minecraft061/index.html",
+  "assets": [
+    "https://s3.regru.cloud/rgc-zone/ports/minecraft061/index.js",
+    "https://s3.regru.cloud/rgc-zone/ports/minecraft061/index.wasm",
+    "https://s3.regru.cloud/rgc-zone/ports/minecraft061/index.data"
+  ]
+}

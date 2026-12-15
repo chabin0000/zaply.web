@@ -1,0 +1,39 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zaply-access",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../.local/recovery-assets-v2",
+    "binding": "PUBLIC_ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "BLOCKS_LOBBY", "class_name": "BlocksLobby" },
+      { "name": "CHESS_LOBBY", "class_name": "ChessLobby" },
+      { "name": "GUN_MAYHEM_LOBBY", "class_name": "GunMayhemLobby" }
+    ]
+  },
+  "migrations": [
+    { "tag": "blocks-lobby-v1", "new_sqlite_classes": ["BlocksLobby"] },
+    { "tag": "chess-lobby-v1", "new_sqlite_classes": ["ChessLobby"] },
+    { "tag": "gun-mayhem-lobby-v1", "new_sqlite_classes": ["GunMayhemLobby"] }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "zaply-auth",
+      "database_id": "7914ae8f-fe48-46b1-8cc9-c2cce6cf626a",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "MINECRAFT_UPSTREAM": "https://antivirus-grace-amounts-vector.trycloudflare.com/",
+    "ALLOWED_ORIGINS": "https://zaplyhub.web.app,http://127.0.0.1:4173,http://localhost:4173"
+  }
+}

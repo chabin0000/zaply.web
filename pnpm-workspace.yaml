@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+  protobufjs: true
+  re2: set this to true or false
+  stockfish: true
+  workerd: true

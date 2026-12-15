@@ -1,0 +1,20 @@
+.gm-online-overlay { position: absolute; inset: 0; z-index: 12; display: grid; place-items: center; padding: 24px; background: rgba(7, 10, 15, .86); backdrop-filter: blur(5px); }
+.gm-online-card { width: min(520px, 100%); padding: 30px; border: 2px solid #f97316; border-radius: 8px; background: linear-gradient(145deg, #1c2027, #090b0f); color: #fff; box-shadow: 0 24px 80px rgba(0, 0, 0, .62), inset 0 0 0 1px rgba(255, 255, 255, .08); text-align: center; }
+.gm-kicker { margin: 0; color: #facc15; font-size: 11px; font-weight: 900; letter-spacing: .2em; }
+.gm-online-card h2 { margin: 8px 0 6px; font-size: 32px; letter-spacing: .04em; }
+.gm-online-card [data-gm-status] { min-height: 20px; margin: 0 0 20px; color: #cbd5e1; font-size: 13px; font-weight: 800; }
+.gm-online-card [data-gm-status][data-tone="success"] { color: #86efac; }
+.gm-online-card [data-gm-status][data-tone="error"] { color: #fca5a5; }
+.gm-online-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.gm-online-card button { border: 1px solid #fdba74; border-radius: 5px; padding: 12px 14px; background: linear-gradient(#f97316, #c2410c); color: #fff; font-weight: 900; letter-spacing: .05em; cursor: pointer; }
+.gm-online-card button:hover { filter: brightness(1.12); }
+.gm-join-form { display: flex; gap: 8px; margin-top: 12px; }
+.gm-join-form label { flex: 1; text-align: left; color: #cbd5e1; font-size: 10px; font-weight: 900; letter-spacing: .1em; }
+.gm-join-form input { display: block; width: 100%; box-sizing: border-box; margin-top: 5px; border: 1px solid #64748b; border-radius: 5px; padding: 11px; background: #0f172a; color: #fff; font: 800 18px/1 monospace; letter-spacing: .18em; }
+.gm-room { display: grid; gap: 4px; margin: 16px 0; padding: 16px; border: 1px dashed #f97316; background: #111827; }
+.gm-room span, .gm-room small { color: #94a3b8; font-size: 10px; font-weight: 900; letter-spacing: .12em; }
+.gm-room strong { color: #facc15; font: 900 34px/1 monospace; letter-spacing: .16em; }
+.gm-back { margin-top: 16px !important; border-color: #475569 !important; background: #1f2937 !important; }
+.gm-remote-video { width: 100%; max-height: 360px; margin-top: 10px; background: #000; object-fit: contain; }
+.gm-controls { display: grid; gap: 3px; margin-top: 10px; color: #e2e8f0; font-size: 11px; }
+.gm-controls b { color: #facc15; letter-spacing: .1em; }

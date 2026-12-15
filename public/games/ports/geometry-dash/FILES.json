@@ -1,0 +1,117 @@
+{
+  "game": "geometry-dash",
+  "finalizedAt": "2026-10-18T14:30:55.116Z",
+  "bytes": 273483223,
+  "files": [
+    {
+      "file": "gd_web.data.br.part1",
+      "bytes": 20866662,
+      "sha256": "8dcd97bf3d544be428fc5ce12e6ed1bea1bc7738e284777ee3d408a51ed32ca0"
+    },
+    {
+      "file": "gd_web.data.br.part10",
+      "bytes": 20866662,
+      "sha256": "3b06a4c4e4f633b5f79f6535849e56199058993cf1360f8ecccc9fe0ad29eb71"
+    },
+    {
+      "file": "gd_web.data.br.part11",
+      "bytes": 20866662,
+      "sha256": "76dc1ac03d6c09bfa5ac5cb682d0dce473815a819c0419be13c941ef9c19a43c"
+    },
+    {
+      "file": "gd_web.data.br.part12",
+      "bytes": 20866662,
+      "sha256": "a1cf1dcc881b71b838498ce7b9de0f1d2be67e5966de32f8e847acb86729355c"
+    },
+    {
+      "file": "gd_web.data.br.part13",
+      "bytes": 6977023,
+      "sha256": "6ea78cf68be5fd45cff4f0d1ffa12b0d4dee8731823f91ebc2f916c7714963a1"
+    },
+    {
+      "file": "gd_web.data.br.part2",
+      "bytes": 20866662,
+      "sha256": "eb0c17a53a5702a985e884a041d267b5bb4b5e311f62eac57f8b4c65f5c11829"
+    },
+    {
+      "file": "gd_web.data.br.part3",
+      "bytes": 20866662,
+      "sha256": "c01acba8d938e44c4637b803599440ee5b7ecd66de594bc77d5a8719409a7e38"
+    },
+    {
+      "file": "gd_web.data.br.part4",
+      "bytes": 20866662,
+      "sha256": "2069b3f5ccd35f1a27214f1a84bac0b45ac6a57589b4cf148d8734bd22dd1175"
+    },
+    {
+      "file": "gd_web.data.br.part5",
+      "bytes": 20866662,
+      "sha256": "22a9e8bfeb3947e9b8017134f9daf14a15cca3306621a95b8b8216fd92307129"
+    },
+    {
+      "file": "gd_web.data.br.part6",
+      "bytes": 20866662,
+      "sha256": "90148f57eca1c82d40e2d47e5754facdac56493ab32d29a6bfc294dc06d4ba4d"
+    },
+    {
+      "file": "gd_web.data.br.part7",
+      "bytes": 20866662,
+      "sha256": "80ab817fa6e2f0effd5b8e7323b995b97f386f4cc570bb2cdc90d44f96bf53f9"
+    },
+    {
+      "file": "gd_web.data.br.part8",
+      "bytes": 20866662,
+      "sha256": "b4a513c7540f4186a17b81ff12e0c97abfdfc7e275183f3be492655a8d317034"
+    },
+    {
+      "file": "gd_web.data.br.part9",
+      "bytes": 20866662,
+      "sha256": "388117f56e74a3d8bf1071be9d7dbf1bc64199dc99760c9e63cf634ecec1125d"
+    },
+    {
+      "file": "gd_web.js.br",
+      "bytes": 92500,
+      "sha256": "2fe5012275ffe78400cee50e6c79bb03313dc462a9461d897744764b129bf4be"
+    },
+    {
+      "file": "gd_web.wasm.br",
+      "bytes": 12107602,
+      "sha256": "b5d5e221197bf8e2558c0f0b84d921e06259a6beea9a699cd809e7f118d2686d"
+    },
+    {
+      "file": "gd-saves.js",
+      "bytes": 3820,
+      "sha256": "1d8c8edb2f0b4f1996c65981f637aab59b6b7fc9495e53795014fa135b08f8d9"
+    },
+    {
+      "file": "index.html",
+      "bytes": 1474249,
+      "sha256": "d56049708561cafa5901cfb0b108a8a617135ad1c428080fb0a28628e3059008"
+    },
+    {
+      "file": "ref/favicon.ico",
+      "bytes": 270398,
+      "sha256": "c8c95b34e051b78109213d57138bafd436e89b74ef9db0f840907d40a49746dc"
+    },
+    {
+      "file": "ref/fondo_gd.jpg",
+      "bytes": 2102704,
+      "sha256": "756a924c066b2dd48b71ceabf7f6ef921a0c55e957459b066313a9d7397a4122"
+    },
+    {
+      "file": "ref/load.png",
+      "bytes": 7062,
+      "sha256": "fafa97fba3b0b3bd1a31ac6c3f9bdcd2cd7a754c1362cca8436a04ed47e3c477"
+    },
+    {
+      "file": "ref/logo.png",
+      "bytes": 43718,
+      "sha256": "b52df7335c8b76110b995e16e0d0005505556a1a6948b31bcca9e14cd3ee7d52"
+    },
+    {
+      "file": "SOURCE.json",
+      "bytes": 4203,
+      "sha256": "361e6faedb6eb98c046f5ceb6cabb624926e67fc21f7483e2a11f64ed5b41ad5"
+    }
+  ]
+}

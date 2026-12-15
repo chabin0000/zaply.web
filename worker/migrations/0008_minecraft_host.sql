@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS minecraft_host (
+ id INTEGER PRIMARY KEY CHECK(id=1),
+ upstream TEXT NOT NULL,
+ updated_at INTEGER NOT NULL
+);

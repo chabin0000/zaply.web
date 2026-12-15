@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "zaply-game-hub-2026"
+  },
+  "targets": {
+    "zaply-game-hub-2026": {
+      "hosting": {
+        "zaplyhub": [
+          "zaplyhub"
+        ]
+      }
+    }
+  }
+}

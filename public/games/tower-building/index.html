@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Tower Building</title>
+  <link rel="icon" href="./assets/favicon.png">
+  <style>
+    *{margin:0;padding:0}html,body{width:100%;height:100%;overflow:hidden;background:#f95240 url(assets/main-bg.png)}body{font-family:Arial,sans-serif}.hide{display:none!important}#canvas{position:fixed;inset:0;z-index:1;margin:auto}.loading{height:100%;display:grid;place-content:center;color:#fff;text-align:center}.loading img{width:min(180px,45vw);display:block;margin:auto}.landing{position:fixed;inset:0;z-index:2;display:grid;place-content:center;gap:24px;text-align:center}.landing img{display:block;margin:auto}.landing .title{width:min(420px,72vw)}.landing .start{width:min(260px,58vw);cursor:pointer}.modal .mask{position:fixed;inset:0;background:#000;opacity:.6}.modal-content{position:fixed;inset:0;display:grid;place-content:center}.modal .main{width:min(480px,86vw);position:relative}.modal .bg{width:100%}.modal-main{position:absolute;inset:0;text-align:center}.over-img{width:78%;margin-top:12%}.over-score{margin-top:-9%;font-size:48px;color:#ff735c;text-shadow:-2px -2px #fff,2px 2px #fff}.over-button-b{display:block;width:68%;margin:10px auto;cursor:pointer}
+  </style>
+</head>
+<body>
+  <canvas id="canvas" class="hide"></canvas>
+  <main class="loading"><img src="./assets/main-loading.gif" alt=""><p data-progress>Loading…</p></main>
+  <section class="landing hide"><img src="./assets/main-index-title.png" class="title" alt="Tower Building"><img id="start" src="./assets/main-index-start.png" class="start" alt="Start"></section>
+  <section id="modal" class="modal hide"><div class="mask"></div><div class="modal-content"><div class="main"><img src="./assets/main-modal-bg.png" class="bg" alt=""><div class="modal-main"><div id="over-modal" class="hide"><img src="./assets/main-modal-over.png" class="over-img" alt="Game over"><div id="score" class="over-score"></div><img src="./assets/main-modal-again-b.png" class="over-button-b js-reload" alt="Play again"></div></div></div></div></section>
+  <script src="./dist/main.js"></script>
+  <script>
+    let domReady=false,canvasReady=false,gameStart=false,score=0,successCount=0,runStartedAt=0;
+    const loading=document.querySelector('.loading'),landing=document.querySelector('.landing'),modal=document.querySelector('#modal'),progress=document.querySelector('[data-progress]');
+    function reveal(){if(domReady&&canvasReady){document.querySelector('#canvas').classList.remove('hide');loading.classList.add('hide');landing.classList.remove('hide')}}
+    function updateLoading(status){const total=Math.max(1,Number(status.total)||1),done=Number(status.success)||0;if(Number(status.failed)>0){progress.textContent='게임 asset을 불러오지 못했습니다.';return}progress.textContent=`${Math.min(100,Math.floor(done/total*100))}%`;if(done>=total){canvasReady=true;reveal()}}
+    function gameOver(failed){if(failed<3)return;document.querySelector('#score').textContent=score;modal.classList.remove('hide');document.querySelector('#over-modal').classList.remove('hide');parent.postMessage({source:'zaply-game',type:'result',payload:{score:Math.max(0,Number(score)||0),durationMs:Math.max(500,Date.now()-runStartedAt),successCount:Number(successCount)||0,failedCount:Number(failed)||0,victory:false}},location.origin)}
+    const game=TowerGame({width:Math.min(window.innerWidth,Math.ceil(window.innerHeight/1.5)),height:window.innerHeight,canvasId:'canvas',soundOn:true,setGameScore(value){score=value},setGameSuccess(value){successCount=value},setGameFailed:gameOver});
+    game.load(()=>game.init(),updateLoading);
+    function startGame(){if(gameStart)return;gameStart=true;runStartedAt=Date.now();landing.classList.add('hide');landing.setAttribute('aria-hidden','true');game.start();try{game.playBgm()}catch(error){console.warn('BGM playback was blocked.',error)}}
+    document.querySelector('#start').addEventListener('click',startGame);
+    landing.addEventListener('click',(event)=>{if(event.target.closest('#start'))startGame()});
+    document.querySelector('.js-reload').addEventListener('click',()=>location.reload());
+    window.addEventListener('load',()=>{domReady=true;reveal()});
+  </script>
+</body>
+</html>

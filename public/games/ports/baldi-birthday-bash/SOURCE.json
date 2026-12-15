@@ -1,0 +1,41 @@
+{
+  "repo": "https://github.com/woahhcrackers/BirthdayBashWeb",
+  "commit": "f22a04332cae67dc1e79b15d7bf69a9c19134b4d",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://raw.githubusercontent.com/woahhcrackers/BirthdayBashWeb/f22a04332cae67dc1e79b15d7bf69a9c19134b4d/index.html"
+    },
+    {
+      "file": "README.md",
+      "source": "https://raw.githubusercontent.com/woahhcrackers/BirthdayBashWeb/f22a04332cae67dc1e79b15d7bf69a9c19134b4d/README.md"
+    },
+    {
+      "file": "Build/BirthdayBashWeb.data.001",
+      "source": "https://raw.githubusercontent.com/woahhcrackers/BirthdayBashWeb/f22a04332cae67dc1e79b15d7bf69a9c19134b4d/Build/BirthdayBashWeb.data.001"
+    },
+    {
+      "file": "Build/BirthdayBashWeb.data.002",
+      "source": "https://raw.githubusercontent.com/woahhcrackers/BirthdayBashWeb/f22a04332cae67dc1e79b15d7bf69a9c19134b4d/Build/BirthdayBashWeb.data.002"
+    },
+    {
+      "file": "Build/BirthdayBashWeb.framework.js",
+      "source": "https://raw.githubusercontent.com/woahhcrackers/BirthdayBashWeb/f22a04332cae67dc1e79b15d7bf69a9c19134b4d/Build/BirthdayBashWeb.framework.js"
+    },
+    {
+      "file": "Build/BirthdayBashWeb.loader.js",
+      "source": "https://raw.githubusercontent.com/woahhcrackers/BirthdayBashWeb/f22a04332cae67dc1e79b15d7bf69a9c19134b4d/Build/BirthdayBashWeb.loader.js"
+    },
+    {
+      "file": "Build/BirthdayBashWeb.wasm",
+      "source": "https://raw.githubusercontent.com/woahhcrackers/BirthdayBashWeb/f22a04332cae67dc1e79b15d7bf69a9c19134b4d/Build/BirthdayBashWeb.wasm"
+    }
+  ],
+  "localChanges": "Launcher adapted to load installed assets in ZAPLY.",
+  "joinedFiles": {
+    "Build/BirthdayBashWeb.data": [
+      "Build/BirthdayBashWeb.data.001",
+      "Build/BirthdayBashWeb.data.002"
+    ]
+  }
+}

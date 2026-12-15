@@ -1,0 +1,16 @@
+{
+  "version": "1.12.2 u3",
+  "source": "https://dev.eaglercraft.com/downloads",
+  "files": [
+    {
+      "source": "Eaglercraft_1.12.2_u3_WASM_Offline.html",
+      "sha256": "973ccf4593e3a39400150dbcca03b527ab289703072648d60bb5bd9e260ee209",
+      "build": "wasm"
+    },
+    {
+      "source": "Eaglercraft_1.12.2_u3_Offline.html",
+      "sha256": "7a10dba907c169ada282a7695e323c3a9062acad882340c9021720a8b4e3a5ee",
+      "build": "js"
+    }
+  ]
+}

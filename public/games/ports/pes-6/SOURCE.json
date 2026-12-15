@@ -1,0 +1,188 @@
+{
+  "game": "pes-6",
+  "artifactOrigin": "https://pes6.optijuegos.net/",
+  "installedAt": "2026-10-17T15:21:34.090Z",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://pes6.optijuegos.net/index.html"
+    },
+    {
+      "file": "assets/favicon.png",
+      "source": "https://pes6.optijuegos.net/assets/favicon.png"
+    },
+    {
+      "file": "css/styles.css",
+      "source": "https://pes6.optijuegos.net/css/styles.css"
+    },
+    {
+      "file": "assets/background.png",
+      "source": "https://pes6.optijuegos.net/assets/background.png"
+    },
+    {
+      "file": "css/rooms.css",
+      "source": "https://pes6.optijuegos.net/css/rooms.css"
+    },
+    {
+      "file": "assets/logo.png",
+      "source": "https://pes6.optijuegos.net/assets/logo.png"
+    },
+    {
+      "file": "assets/logo2.png",
+      "source": "https://pes6.optijuegos.net/assets/logo2.png"
+    },
+    {
+      "file": "js/config.js",
+      "source": "https://pes6.optijuegos.net/js/config.js"
+    },
+    {
+      "file": "js/ads.js",
+      "source": "https://pes6.optijuegos.net/js/ads.js"
+    },
+    {
+      "file": "js/core.js",
+      "source": "https://pes6.optijuegos.net/js/core.js"
+    },
+    {
+      "file": "js/netserver.js",
+      "source": "https://pes6.optijuegos.net/js/netserver.js"
+    },
+    {
+      "file": "js/rooms/room_link.js",
+      "source": "https://pes6.optijuegos.net/js/rooms/room_link.js"
+    },
+    {
+      "file": "js/rooms/player_name.js",
+      "source": "https://pes6.optijuegos.net/js/rooms/player_name.js"
+    },
+    {
+      "file": "js/rooms/room_browser.js",
+      "source": "https://pes6.optijuegos.net/js/rooms/room_browser.js?v=20261007-idle1"
+    },
+    {
+      "file": "js/storage.js",
+      "source": "https://pes6.optijuegos.net/js/storage.js"
+    },
+    {
+      "file": "js/settings.js",
+      "source": "https://pes6.optijuegos.net/js/settings.js"
+    },
+    {
+      "file": "js/runtime/renderer.js",
+      "source": "https://pes6.optijuegos.net/js/runtime/renderer.js"
+    },
+    {
+      "file": "js/online.js",
+      "source": "https://pes6.optijuegos.net/js/online.js?v=20261007-idle1"
+    },
+    {
+      "file": "js/saves.js",
+      "source": "https://pes6.optijuegos.net/js/saves.js"
+    },
+    {
+      "file": "js/data.js",
+      "source": "https://pes6.optijuegos.net/js/data.js"
+    },
+    {
+      "file": "js/range-cache.js",
+      "source": "https://pes6.optijuegos.net/js/range-cache.js"
+    },
+    {
+      "file": "js/savedata.js",
+      "source": "https://pes6.optijuegos.net/js/savedata.js"
+    },
+    {
+      "file": "js/pakdownload.js",
+      "source": "https://pes6.optijuegos.net/js/pakdownload.js"
+    },
+    {
+      "file": "js/commentary-preload.js",
+      "source": "https://pes6.optijuegos.net/js/commentary-preload.js"
+    },
+    {
+      "file": "js/bindings.js",
+      "source": "https://pes6.optijuegos.net/js/bindings.js"
+    },
+    {
+      "file": "js/gamepads.js",
+      "source": "https://pes6.optijuegos.net/js/gamepads.js"
+    },
+    {
+      "file": "js/touch.js",
+      "source": "https://pes6.optijuegos.net/js/touch.js"
+    },
+    {
+      "file": "js/runtime/loader.js",
+      "source": "https://pes6.optijuegos.net/js/runtime/loader.js"
+    },
+    {
+      "file": "js/runtime/debug.js",
+      "source": "https://pes6.optijuegos.net/js/runtime/debug.js"
+    },
+    {
+      "file": "js/runtime/downloads.js",
+      "source": "https://pes6.optijuegos.net/js/runtime/downloads.js"
+    },
+    {
+      "file": "js/runtime/module.js",
+      "source": "https://pes6.optijuegos.net/js/runtime/module.js"
+    },
+    {
+      "file": "js/runtime/player.js",
+      "source": "https://pes6.optijuegos.net/js/runtime/player.js?v=20261007-idle1"
+    },
+    {
+      "file": "js/runtime/background.js",
+      "source": "https://pes6.optijuegos.net/js/runtime/background.js"
+    },
+    {
+      "file": "js/runtime.js",
+      "source": "https://pes6.optijuegos.net/js/runtime.js"
+    },
+    {
+      "file": "js/errors.js",
+      "source": "https://pes6.optijuegos.net/js/errors.js"
+    },
+    {
+      "file": "js/ui.js",
+      "source": "https://pes6.optijuegos.net/js/ui.js?v=20261010-fps1"
+    },
+    {
+      "file": "js/news.js",
+      "source": "https://pes6.optijuegos.net/js/news.js"
+    },
+    {
+      "file": "js/compat.js",
+      "source": "https://pes6.optijuegos.net/js/compat.js"
+    },
+    {
+      "file": "js/app.js",
+      "source": "https://pes6.optijuegos.net/js/app.js"
+    },
+    {
+      "file": "PES6Recomp.js",
+      "source": "https://pes6.optijuegos.net/PES6Recomp.js"
+    },
+    {
+      "file": "PES6Recomp.wasm.gz",
+      "source": "https://pes6.optijuegos.net/PES6Recomp.wasm.gz"
+    },
+    {
+      "file": "PES6Recomp.data.gz",
+      "source": "https://pes6.optijuegos.net/PES6Recomp.data.gz"
+    },
+    {
+      "file": "assets/pak-commentary.json",
+      "source": "https://pes6.optijuegos.net/assets/pak-commentary.json"
+    },
+    {
+      "file": "assets/pak-commentary-mariano.json",
+      "source": "https://pes6.optijuegos.net/assets/pak-commentary-mariano.json"
+    },
+    {
+      "file": "game.pak",
+      "source": "https://gitlab.com/api/v4/projects/87089186/packages/generic/game/1.0/iamarianotraining.html"
+    }
+  ],
+  "integrity": "Final installed file sizes and hashes are in FILES.json; this document records acquisition provenance."
+}

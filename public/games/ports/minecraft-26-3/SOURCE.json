@@ -1,0 +1,451 @@
+{
+  "version": "26.3",
+  "release": "https://vv5w1nd5shwu8yc6.public.blob.vercel-storage.com/offline/26.3/V0.99/Eagler26-26.3-Recommended.html",
+  "sha256": "11c26e615c1c105baaae32472e74293b69ed52b0260684884af4d8d4290f99bb",
+  "buildId": "V0.99-3a9034f12594",
+  "resources": [
+    {
+      "name": "boot-screen.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 6535,
+      "stored": 2652,
+      "sha256": "b5ec7c14ae1b3f674be453f07fec641f325145aa43fffca60f6b0b52d6ca517a",
+      "specifiers": [
+        "eagler26/boot-screen.js"
+      ]
+    },
+    {
+      "name": "browser-aes-cfb8.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 4255,
+      "stored": 1606,
+      "sha256": "b8e63e5bf5dc747cda3997c84ca8dcaaf15436b86a15a61ba853f552afe4aa53",
+      "specifiers": [
+        "eagler26/browser-aes-cfb8.js"
+      ]
+    },
+    {
+      "name": "browser-assets.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 5687,
+      "stored": 2106,
+      "sha256": "d20caa3f525e274df5d94057d3a2955e901c9e163b9117d2b1f55c713c561a47",
+      "specifiers": [
+        "eagler26/browser-assets.js"
+      ]
+    },
+    {
+      "name": "browser-audio.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 28802,
+      "stored": 8423,
+      "sha256": "171322d42b76fd5544eb7cd4005a67a551bfd0371ee6ca7ff630199b640ee8e2",
+      "specifiers": [
+        "eagler26/browser-audio.js"
+      ]
+    },
+    {
+      "name": "browser-diagnostics.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 43869,
+      "stored": 12838,
+      "sha256": "b7be9002478c9d43218d8db7944eeb8505f606f1e22356243b49e8539fecf3a6",
+      "specifiers": [
+        "eagler26/browser-diagnostics.js"
+      ]
+    },
+    {
+      "name": "browser-gl-state.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 14402,
+      "stored": 4616,
+      "sha256": "381388e7296a4b8b0b66e1d64dd8a3030c975cdc97d4022da9ed90247e06e567",
+      "specifiers": [
+        "eagler26/browser-gl-state.js"
+      ]
+    },
+    {
+      "name": "browser-goldproxy.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 18208,
+      "stored": 6654,
+      "sha256": "60381233fd86cacf3ace90af76de0fe3fd312c32cdc235d89e56f0d85435211f",
+      "specifiers": [
+        "eagler26/browser-goldproxy.js"
+      ]
+    },
+    {
+      "name": "browser-mesh.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 5815,
+      "stored": 2159,
+      "sha256": "6b25aed40e28eedf17996e3364b98d07fc349d637888df76b9cca6853be058c2",
+      "specifiers": [
+        "eagler26/browser-mesh.js"
+      ]
+    },
+    {
+      "name": "browser-packs.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 17608,
+      "stored": 6282,
+      "sha256": "4132ba165e65be61145f4b9f33d304dd85b8fea7ea0a6b2da5087cc6d3cd0dc3",
+      "specifiers": [
+        "eagler26/browser-packs.js"
+      ]
+    },
+    {
+      "name": "browser-perf.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 49268,
+      "stored": 15955,
+      "sha256": "888bcbc41719b9e6ef54d00eb78d4e34d261f70c5ab73fe9f74ee1599c455460",
+      "specifiers": [
+        "eagler26/browser-perf.js"
+      ]
+    },
+    {
+      "name": "browser-status.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 13288,
+      "stored": 4723,
+      "sha256": "572586731225ad16d96af6f4ff845fe8556976d8ac669c073a51781b18641b6b",
+      "specifiers": [
+        "eagler26/browser-status.js"
+      ]
+    },
+    {
+      "name": "browser-storage.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 14516,
+      "stored": 4162,
+      "sha256": "9a2cc49c846d5151ee0b960468ff71e037c75bc302e332561201d2a0b41ec6ac",
+      "specifiers": [
+        "eagler26/browser-storage.js"
+      ]
+    },
+    {
+      "name": "browser-ws.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 8869,
+      "stored": 2814,
+      "sha256": "4ccb988fcd250a813aaba07214d6efd94d78cdbf7d37b9074bac2cfcc7d9e64f",
+      "specifiers": [
+        "eagler26/browser-ws.js"
+      ]
+    },
+    {
+      "name": "client.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 12748,
+      "stored": 3916,
+      "sha256": "e73e29ad9916b69d52aa60d26f98d057b60a4410ec58c3bf4b592f5274b05609",
+      "specifiers": [
+        "eagler26/client.js"
+      ]
+    },
+    {
+      "name": "device-check.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 1973,
+      "stored": 1070,
+      "sha256": "3b53be1328216458d2885cb13fa8512c555c9a6ef925a25032177e03f48593ab",
+      "specifiers": [
+        "eagler26/device-check.js"
+      ]
+    },
+    {
+      "name": "diagnostics-core.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 46664,
+      "stored": 14793,
+      "sha256": "123bfeeea8f48a80bd6a9bf60de06ad61da6bff1e4c5400bd6e6db92b02eea5e",
+      "specifiers": [
+        "eagler26/diagnostics-core.js"
+      ]
+    },
+    {
+      "name": "eagler-config.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 1125,
+      "stored": 559,
+      "sha256": "473352bff146bc6fb91d57a38245cb15cc04b3a9a74a3a51950dd91ef879bb5d",
+      "specifiers": [
+        "eagler26/eagler-config.js"
+      ]
+    },
+    {
+      "name": "goldproxy-reconnect.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 7089,
+      "stored": 2816,
+      "sha256": "e8cb01e4a92c9d5fc02cd74389fdfce522b28c769eef08a5c1f91237d4b36041",
+      "specifiers": [
+        "eagler26/goldproxy-reconnect.js"
+      ]
+    },
+    {
+      "name": "perf-breakdown-core.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 26789,
+      "stored": 8157,
+      "sha256": "d7f5bb5c7aad6e4b168cc241c46109555d39d55b1849c2613e4d8e77a9d1e32c",
+      "specifiers": [
+        "eagler26/perf-breakdown-core.js"
+      ]
+    },
+    {
+      "name": "wasm/eaglercraft-26.2-client.wasm-runtime.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 38549,
+      "stored": 8830,
+      "sha256": "710bfe8d0853baa15fba597e8911047b65773d301b6af29a6c65f7907e0ec2ca",
+      "specifiers": [
+        "eagler26/wasm/eaglercraft-26.2-client.wasm-runtime.js",
+        "eagler26/wasm/eaglercraft-26.2-client.wasm-runtime.js?v=0.9900"
+      ]
+    },
+    {
+      "name": "mesh-worker.js",
+      "kind": "worker",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 42182,
+      "stored": 13186,
+      "sha256": "fb01533f2018f87e807c76cd8f55780fffa66ddfae78add63fc9dad9985496d9"
+    },
+    {
+      "name": "wasm/eaglercraft-26.2-client.wasm",
+      "kind": "data",
+      "type": "application/wasm",
+      "encoding": "gzip",
+      "size": 100330444,
+      "stored": 21723457,
+      "sha256": "3a9034f12594164787583db51eebd033ca0760f44b9cd9b368f037708d4081b3"
+    },
+    {
+      "name": "assets/assets.idx",
+      "kind": "data",
+      "type": "application/json",
+      "encoding": "gzip",
+      "size": 4220938,
+      "stored": 420214,
+      "sha256": "e9cf889be7050c146e86c0e42fc1839c913696e67df7c7fe164c4c4780803665"
+    },
+    {
+      "name": "assets/assets.bin",
+      "kind": "data",
+      "type": "application/octet-stream",
+      "encoding": "gzip",
+      "size": 23434359,
+      "stored": 11565449,
+      "sha256": "10824aacc11f5cb37fc30fe32ff14c84f62d53d47c4658419d05900c75a3a710"
+    },
+    {
+      "name": "audio/catalog.json",
+      "kind": "data",
+      "type": "application/json",
+      "encoding": "gzip",
+      "size": 268475,
+      "stored": 17884,
+      "sha256": "f41c8db69bcd0fa19a7146234a82c2544f06ac2637083011528c25bf2863edb8"
+    },
+    {
+      "name": "audio/sfx-optimized.idx",
+      "kind": "data",
+      "type": "application/json",
+      "encoding": "gzip",
+      "size": 342454,
+      "stored": 57723,
+      "sha256": "341d936f0876d1586988e11575632c0c40d6825495985c2b9ba926be3e83a68a"
+    },
+    {
+      "name": "audio/sfx-optimized.bin",
+      "kind": "data",
+      "type": "application/octet-stream",
+      "encoding": "identity",
+      "size": 43577439,
+      "stored": 43577439,
+      "sha256": "d8ef380ddfc0a592d5d9e02dd9cba874e96aa1bddc139c6adb3614f8959c9885"
+    },
+    {
+      "name": "audio/music-optimized.idx",
+      "kind": "data",
+      "type": "application/json",
+      "encoding": "gzip",
+      "size": 5193,
+      "stored": 1501,
+      "sha256": "9fd71c213dd6569ec51d58e51fcc04362d3843a7d65075d808d25e0b12668201"
+    },
+    {
+      "name": "audio/music-optimized.bin",
+      "kind": "data",
+      "type": "application/octet-stream",
+      "encoding": "identity",
+      "size": 178593057,
+      "stored": 178593057,
+      "sha256": "49f72d9cbaaef04e58b32f51ad939b31e0dbf20979de892ce2538fbf1d707053"
+    },
+    {
+      "name": "audio/records-optimized.idx",
+      "kind": "data",
+      "type": "application/json",
+      "encoding": "gzip",
+      "size": 1418,
+      "stored": 453,
+      "sha256": "77cb83fe236e549efc252be7bf4869514661471e489b007298de969fd1a3706b"
+    },
+    {
+      "name": "audio/records-optimized.bin",
+      "kind": "data",
+      "type": "application/octet-stream",
+      "encoding": "identity",
+      "size": 22834623,
+      "stored": 22834623,
+      "sha256": "01c1d0dcc8247af988684f9bc4699f6f4fa00dac781a6e9f6e146687cbb36841"
+    },
+    {
+      "name": "browser-singleplayer.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 19543,
+      "stored": 6813,
+      "sha256": "7116cefcbdec7b2b04ea37dbd04636252ce8bcea61d22512bccd08a1a8a1a78b",
+      "specifiers": [
+        "eagler26/browser-singleplayer.js"
+      ]
+    },
+    {
+      "name": "sp/sp-host.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 15232,
+      "stored": 4737,
+      "sha256": "ede20d596feee67381d3b058ac4533f35147dcf112ac5c67f009a52a604fbd3b",
+      "specifiers": [
+        "eagler26/sp/sp-host.js"
+      ]
+    },
+    {
+      "name": "sp/sp-local-socket.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 8402,
+      "stored": 3248,
+      "sha256": "00f7a36ed7b1333ae56308c50cc390aecb1ff93f4c646e5c34680d8eca5e2f07",
+      "specifiers": [
+        "eagler26/sp/sp-local-socket.js"
+      ]
+    },
+    {
+      "name": "sp/sp-durable.js",
+      "kind": "module",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 9483,
+      "stored": 3273,
+      "sha256": "ce85571295936d6626fe12735a2347621f5cbdcb298859bf50618a2a1c6360c9",
+      "specifiers": [
+        "eagler26/sp/sp-durable.js"
+      ]
+    },
+    {
+      "name": "sp/src/sp-storage.js",
+      "kind": "data",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 14745,
+      "stored": 4323,
+      "sha256": "304c1d7f8c81ac43a529bcc28f2e59bcd2a21aa9571be9f89877d739c0680fc1"
+    },
+    {
+      "name": "sp/src/sp-local-socket.js",
+      "kind": "data",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 8402,
+      "stored": 3248,
+      "sha256": "00f7a36ed7b1333ae56308c50cc390aecb1ff93f4c646e5c34680d8eca5e2f07"
+    },
+    {
+      "name": "sp/src/sp-durable.js",
+      "kind": "data",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 9483,
+      "stored": 3273,
+      "sha256": "ce85571295936d6626fe12735a2347621f5cbdcb298859bf50618a2a1c6360c9"
+    },
+    {
+      "name": "sp/src/sp-server-worker.js",
+      "kind": "data",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 19399,
+      "stored": 6195,
+      "sha256": "c5735aebdaa8d8104b0d4390a8dc33f1761a2446ccf6238d6c3589c9b9e81265"
+    },
+    {
+      "name": "sp/wasm/eagler26-server.wasm-runtime.js",
+      "kind": "data",
+      "type": "text/javascript",
+      "encoding": "gzip",
+      "size": 42450,
+      "stored": 10306,
+      "sha256": "86f008616b593a968379532ee0a663fbda5250727a5740b3c56e04567e4d4d09"
+    },
+    {
+      "name": "sp/wasm/eagler26-server.wasm",
+      "kind": "data",
+      "type": "application/wasm",
+      "encoding": "gzip",
+      "size": 53943594,
+      "stored": 13888869,
+      "sha256": "88b18a08bbd6748cbda97aa07e785e0f98b70b5a302893830254f11e98193d29"
+    }
+  ],
+  "chunks": 73
+}

@@ -1,0 +1,127 @@
+{
+  "repo": "https://github.com/irv77/hd_fnaf",
+  "commit": "8ddade73bcf0c30f4535d48af778d238f8ffd5a6",
+  "files": [
+    {
+      "file": "index.html",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/index.html"
+    },
+    {
+      "file": "favicon.ico",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/favicon.ico"
+    },
+    {
+      "file": "src/Runtime.js",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/Runtime.js"
+    },
+    {
+      "file": "resources/animatronic.png",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/resources/animatronic.png"
+    },
+    {
+      "file": "resources/background.gif",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/resources/background.gif"
+    },
+    {
+      "file": "resources/launcher-text.png",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/resources/launcher-text.png"
+    },
+    {
+      "file": "resources/office.png",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/resources/office.png"
+    },
+    {
+      "file": "resources/title.png",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/resources/title.png"
+    },
+    {
+      "file": "resources/vignette.png",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/resources/vignette.png"
+    },
+    {
+      "file": "src/resources.zip.part1",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part1"
+    },
+    {
+      "file": "src/resources.zip.part2",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part2"
+    },
+    {
+      "file": "src/resources.zip.part3",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part3"
+    },
+    {
+      "file": "src/resources.zip.part4",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part4"
+    },
+    {
+      "file": "src/resources.zip.part5",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part5"
+    },
+    {
+      "file": "src/resources.zip.part6",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part6"
+    },
+    {
+      "file": "src/resources.zip.part7",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part7"
+    },
+    {
+      "file": "src/resources.zip.part8",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part8"
+    },
+    {
+      "file": "src/resources.zip.part9",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part9"
+    },
+    {
+      "file": "src/resources.zip.part10",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part10"
+    },
+    {
+      "file": "src/resources.zip.part11",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part11"
+    },
+    {
+      "file": "src/resources.zip.part12",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part12"
+    },
+    {
+      "file": "src/resources.zip.part13",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part13"
+    },
+    {
+      "file": "src/resources.zip.part14",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part14"
+    },
+    {
+      "file": "src/resources.zip.part15",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part15"
+    },
+    {
+      "file": "src/resources.zip.part16",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part16"
+    },
+    {
+      "file": "src/resources.zip.part17",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part17"
+    },
+    {
+      "file": "src/resources.zip.part18",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part18"
+    },
+    {
+      "file": "src/resources.zip.part19",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part19"
+    },
+    {
+      "file": "src/resources.zip.part20",
+      "source": "https://raw.githubusercontent.com/irv77/hd_fnaf/8ddade73bcf0c30f4535d48af778d238f8ffd5a6/1/src/resources.zip.part20"
+    },
+    {
+      "file": "jszip.min.js",
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"
+    }
+  ],
+  "localChanges": "Launcher adapted to load installed assets in ZAPLY."
+}

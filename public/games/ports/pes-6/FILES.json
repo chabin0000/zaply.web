@@ -1,0 +1,242 @@
+{
+  "game": "pes-6",
+  "finalizedAt": "2026-10-31T10:31:34.471Z",
+  "bytes": 370681533,
+  "files": [
+    {
+      "file": "assets/background.png",
+      "bytes": 190230,
+      "sha256": "2c9bacaeaacd9f4e20bc2cbf6238cff9e83a4c9b83a39f39769779fd51ecd92f"
+    },
+    {
+      "file": "assets/favicon.png",
+      "bytes": 466,
+      "sha256": "6ec81d6269823b2b8277ea0afa732425ab65c92fa8fddfb9401aa3dadd040d9b"
+    },
+    {
+      "file": "assets/logo.png",
+      "bytes": 3859,
+      "sha256": "d2bb5aac589e2fba2b9f292cc28d5c299aa2dbefdebf879c16e1ab85339157d5"
+    },
+    {
+      "file": "assets/logo2.png",
+      "bytes": 8662,
+      "sha256": "e2ac12f92e5893028803681c13b433e9dbfbecc9cf3d9396fe884a46f1572e38"
+    },
+    {
+      "file": "assets/pak-commentary-mariano.json",
+      "bytes": 434,
+      "sha256": "0feb9536d3fd1277a34dd3fb03e081c71bee610dbdf2be95fc36175407170015"
+    },
+    {
+      "file": "assets/pak-commentary.json",
+      "bytes": 406,
+      "sha256": "374374ed7a48abfb5a849e6c6cc4a059191080c5656db12ff322f5e84cad37b3"
+    },
+    {
+      "file": "auto-start.js",
+      "bytes": 141,
+      "sha256": "6f6b2fa048e8f7ca3303bd91413c003f6b7b75672766a4d79f0d4e8cab5d79ae"
+    },
+    {
+      "file": "css/rooms.css",
+      "bytes": 3291,
+      "sha256": "45d6b4d5cfcedc250d182840c156ff4d966430ab8adf2847a4efc40b4dbf2c1a"
+    },
+    {
+      "file": "css/styles.css",
+      "bytes": 31325,
+      "sha256": "bddc58b1bc480700c65e020faa85544208ed76b52c28de830338f08833da1fa5"
+    },
+    {
+      "file": "game.pak",
+      "bytes": 352054197,
+      "sha256": "25b34e3253a7f5d74a72b7d0409ad1447f916778969d9587f9637fb4bad9d549"
+    },
+    {
+      "file": "index.html",
+      "bytes": 27243,
+      "sha256": "60983ed8da91069347cdaa41541944a00d0b184ba163bf145ea0dcf13f64d08c"
+    },
+    {
+      "file": "js/ads.js",
+      "bytes": 870,
+      "sha256": "715e25529462de64e008a4b7731e4ca2343a6a0005b584ae4551d621d168474d"
+    },
+    {
+      "file": "js/app.js",
+      "bytes": 371,
+      "sha256": "90a11e007de2c92f8e84c596adb47346bccc134f8ee33d71dc175aa4dba3c3bc"
+    },
+    {
+      "file": "js/bindings.js",
+      "bytes": 16735,
+      "sha256": "20c73fb605d5a73144b1263a2639bdf512520fb32d6c7adcadad49a9d3576375"
+    },
+    {
+      "file": "js/commentary-preload.js",
+      "bytes": 3928,
+      "sha256": "d849f71416d9353d80f3b158669e396140de9ed82cd5f4040b7e8589347aee5d"
+    },
+    {
+      "file": "js/compat.js",
+      "bytes": 2921,
+      "sha256": "edf7d2ce89f6d49ebdf1d080db985280bb51e55b4a6bf0fdb2e89e9ee191a923"
+    },
+    {
+      "file": "js/config.js",
+      "bytes": 1811,
+      "sha256": "9ef63c81c9004c92edbabdefcf12ba60cd8d7c63ccb193b5e6d5a77a679387df"
+    },
+    {
+      "file": "js/core.js",
+      "bytes": 5146,
+      "sha256": "4d7a5dbdf5720244827202f7b426e9595713336a6ebdd8d406861e51433b9888"
+    },
+    {
+      "file": "js/data.js",
+      "bytes": 7597,
+      "sha256": "a2ba24c43db195d045a7b24b61149d8475b79bce2db347ecf9db79bed9ccc493"
+    },
+    {
+      "file": "js/errors.js",
+      "bytes": 2826,
+      "sha256": "4f71829aa31e2bae06e9ab93fb5f3467c8c5d109e976b1a8c38b719a2442e851"
+    },
+    {
+      "file": "js/gamepads.js",
+      "bytes": 14354,
+      "sha256": "aaf13323aa7552d25820991f0bc33753cb5485decd225cca2754725d2d0f052c"
+    },
+    {
+      "file": "js/netserver.js",
+      "bytes": 1251,
+      "sha256": "a276a80a35d670e3a644ff27685ff7025d6ec848fdc38c0bb69f797e8d4ec4e8"
+    },
+    {
+      "file": "js/news.js",
+      "bytes": 1008,
+      "sha256": "47875db5063271516e64728d255e406ea8aac96dbb9b95f000392b88e7ef29e8"
+    },
+    {
+      "file": "js/online.js",
+      "bytes": 5497,
+      "sha256": "9efcd4d70474526c0cfad426d9327cf2a3fe847bbc4b00179a72610b28751b94"
+    },
+    {
+      "file": "js/pakdownload.js",
+      "bytes": 13340,
+      "sha256": "8e5b7bb84ba06be4e264969d47692b95ca9e3d03de4e7ad9716a8f420580d801"
+    },
+    {
+      "file": "js/range-cache.js",
+      "bytes": 1862,
+      "sha256": "dcaf9b40f01bf5755b4a841f13b248ae3f8fd60efaa35be4812342dd558cb970"
+    },
+    {
+      "file": "js/rooms/player_name.js",
+      "bytes": 1534,
+      "sha256": "6276f4533bd429b1534737a3fe1133c8613caa75fd32a6e7f75992621953662c"
+    },
+    {
+      "file": "js/rooms/room_browser.js",
+      "bytes": 23157,
+      "sha256": "740433ea30c846ab3955037c4b02511c0e184462ccef0c22e45835dcc891fe3d"
+    },
+    {
+      "file": "js/rooms/room_link.js",
+      "bytes": 4327,
+      "sha256": "8c340d9553fccc8e90a7f2df440a6f50c595af214c905c53016e2e44212d3905"
+    },
+    {
+      "file": "js/runtime.js",
+      "bytes": 246,
+      "sha256": "fa392809b62c9fe6d79c2d9d60a74315f6cbb5267282ee597d3ac9c3fb1a4d05"
+    },
+    {
+      "file": "js/runtime/background.js",
+      "bytes": 2340,
+      "sha256": "1017e64c9d5cc0d6dfc7105ff95c31509ebda91ba72ecb4d4ed7956a1bf69b6b"
+    },
+    {
+      "file": "js/runtime/debug.js",
+      "bytes": 8138,
+      "sha256": "1dc96093e098731925e23765998a4be90fc1e3bd001cc3e4d6d3864ff12dbd05"
+    },
+    {
+      "file": "js/runtime/downloads.js",
+      "bytes": 4889,
+      "sha256": "a2ed9a418d56b1b2d645385d279dc4b73e365319df841cb717d5db202aa44fb1"
+    },
+    {
+      "file": "js/runtime/loader.js",
+      "bytes": 11954,
+      "sha256": "2d6f4aae1bd8f333a619d4c79b7433c776b91c07a4dee1b77be9405476d8c84d"
+    },
+    {
+      "file": "js/runtime/module.js",
+      "bytes": 2275,
+      "sha256": "ace38444004038acc32ad6b53630452436dcb16626c341320140ddd4a9c162d7"
+    },
+    {
+      "file": "js/runtime/player.js",
+      "bytes": 7708,
+      "sha256": "145885b59f0fb32acd46cf5768d7645f68a7f1aecd4d4d5f2d03225337b87666"
+    },
+    {
+      "file": "js/runtime/renderer.js",
+      "bytes": 6200,
+      "sha256": "0ea399a88084e1b2d2a0acea15f0ff6abee6ba5506f73bb296e32eae137f75d6"
+    },
+    {
+      "file": "js/savedata.js",
+      "bytes": 8115,
+      "sha256": "5caae4d3ba0dcc985c402b12a10dd064162a2583dc5a1d39f5b156db609eac7d"
+    },
+    {
+      "file": "js/saves.js",
+      "bytes": 11362,
+      "sha256": "48509495d25e6322ae2c3290ad9947cf99980a6457e0cff28f5ee56c4ffcb42f"
+    },
+    {
+      "file": "js/settings.js",
+      "bytes": 9346,
+      "sha256": "b7076234963bac8c3f176099e75f07486bed4c2d509abb1b42bfafef736b0de1"
+    },
+    {
+      "file": "js/storage.js",
+      "bytes": 1292,
+      "sha256": "5e2746e791660452e83f125442d2283219fac3ac344536acab302434c8f533da"
+    },
+    {
+      "file": "js/touch.js",
+      "bytes": 9133,
+      "sha256": "09cf00d41dad565b94dbbd5142ddcc528034068c775530d06e0ff730d8892e78"
+    },
+    {
+      "file": "js/ui.js",
+      "bytes": 2182,
+      "sha256": "863db959c8a6f6f68ffee46853e082a9b33b5b8216aa13f6b3d7e79c2221891e"
+    },
+    {
+      "file": "PES6Recomp.data.gz",
+      "bytes": 2590701,
+      "sha256": "6409ac1d14f689900b9c85ab3fd44a4ad82b7b51fd5a57e068d3af85772adcca"
+    },
+    {
+      "file": "PES6Recomp.js",
+      "bytes": 558370,
+      "sha256": "d4c2980b1d92cdcb98b7e071df8d5606790aa84f91d400ce732c87a527af8228"
+    },
+    {
+      "file": "PES6Recomp.wasm.gz",
+      "bytes": 15013162,
+      "sha256": "dbded9f7fe0c3a4de3c607f471d5c6a06dd1c3bd48fcaea174b5269c0037d8b5"
+    },
+    {
+      "file": "SOURCE.json",
+      "bytes": 5331,
+      "sha256": "75d8401f58026e4d942d7fceb1d4b4b427458c876cd9d5fe573fdb9301c20019"
+    }
+  ]
+}

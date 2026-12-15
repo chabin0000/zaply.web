@@ -1,0 +1,67 @@
+{
+  "game": "super-mario-64",
+  "finalizedAt": "2026-10-18T14:30:50.545Z",
+  "bytes": 17540540,
+  "files": [
+    {
+      "file": "fonts/Mario64.ttf",
+      "bytes": 15492,
+      "sha256": "2420e6d63f1bdc6122a4a15784f2a46373dab8c65766236b1d9bdf32e6f08e59"
+    },
+    {
+      "file": "fonts/Super-Mario-64-DS.ttf",
+      "bytes": 11228,
+      "sha256": "3c51db4c0c8b24bc1513b62333fdbf367a958a66e077e78c5a5c19c1f851d636"
+    },
+    {
+      "file": "game/DynOS.1.0.config.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "game/sm64.us.f3dex2e.js",
+      "bytes": 427424,
+      "sha256": "8616e20d7422cb5d97f962d80cbb5a706e7529cce401a0b90b06bfb2cc337a9f"
+    },
+    {
+      "file": "game/sm64.us.f3dex2e.wasm",
+      "bytes": 16523232,
+      "sha256": "80fbe8e93ea8db1d55aa5bd526f55909ffc7254f8c6e671fa6d1e2718941bd5c"
+    },
+    {
+      "file": "game/sm64config.txt",
+      "bytes": 219,
+      "sha256": "26c0cbf1d8b1edce31777e7c076580292de7cfd48456596992b69a02c88b2c03"
+    },
+    {
+      "file": "images/buttons.png",
+      "bytes": 27647,
+      "sha256": "ba81762733702ed3e5a0006200a7d8aeb5b5735719b2e2cc0a719c0335ddc5d1"
+    },
+    {
+      "file": "images/favicon.ico",
+      "bytes": 1150,
+      "sha256": "708395a94b0daf85f22d721f82d5bc9843492517bd39a99384ec019741346c1e"
+    },
+    {
+      "file": "images/SuperMario64.png",
+      "bytes": 508632,
+      "sha256": "09b44641986cb9be5a90a98e081dccc662b60ccdc8d78f1e4fc65ae4e118f835"
+    },
+    {
+      "file": "index.html",
+      "bytes": 17681,
+      "sha256": "0bdf3206b7df183e9581bd4380f84668bb1e2ab1fa70419501c7bd961df58320"
+    },
+    {
+      "file": "SOURCE.json",
+      "bytes": 1767,
+      "sha256": "cd39219700164b421c21dc644a2b6f8e5b7b9f405e7c6b000b3281c41ef08d3a"
+    },
+    {
+      "file": "style.css",
+      "bytes": 6067,
+      "sha256": "c929df72c680e5805502fdf56a386c671a1168030154e62a8970763d38bf9741"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ZAPLY - 빠르게 게임을 찾아 즐기는 가벼운 게임 허브" />
+    <meta name="theme-color" content="#f8fafc" />
+    <title>ZAPLY</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <div id="home" class="site-shell">
+      <header id="site-header" class="site-header"></header>
+
+      <main id="page-content">
+        <div id="home-page"></div>
+        <template id="preserved-catalog">
+        <a class="site-announcement" href="/notices/game-requests" data-notice-link><strong>공지사항</strong><span>게임 추가하고 싶은거</span><span class="announcement-arrow">자세히 보기 →</span></a>
+        <a class="video-banner" href="https://script.google.com/a/macros/cam.hs.kr/s/AKfycbwZxx2g_EzRWZkU9dAbPFfT_IDdCAM8mkaLagM7xheBan6sBoLli82EJUZfe14_v8Vy/exec" aria-label="ZAPLY VIDEO 바로가기">
+          <img src="/assets/zaply-video-banner.png" alt="ZAPLY VIDEO 유튜브 영상 시청 가능" />
+        </a>
+        <section id="featured" class="featured" aria-labelledby="featured-title">
+          <div class="featured-copy">
+            <p class="eyebrow">FEATURED GAME</p>
+            <h1 id="featured-title">TETRIS</h1>
+            <p class="featured-en">Stack fast. Clear lines. Beat your best.</p>
+            <p class="featured-ko">빠르게 쌓고, 라인을 지우며 최고 기록에 도전하세요.</p>
+            <button id="play-featured" class="play-button" type="button">PLAY NOW</button>
+          </div>
+          <div class="block-art" aria-hidden="true">
+            <span class="block b1"></span><span class="block b2"></span><span class="block b3"></span>
+            <span class="block b4"></span><span class="block b5"></span><span class="block b6"></span>
+            <span class="block b7"></span><span class="block b8"></span><span class="block b9"></span>
+            <span class="block b10"></span><span class="block b11"></span><span class="block b12"></span>
+          </div>
+        </section>
+
+          <div id="game-sections"></div>
+        </template>
+      </main>
+
+      <footer>
+        게임 추가 및 기능 문의 <a href="mailto:rmarikaniri@gmail.com">rmarikaniri@gmail.com</a>
+      </footer>
+    </div>
+  </body>
+</html>

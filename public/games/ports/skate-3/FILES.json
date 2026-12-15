@@ -1,0 +1,127 @@
+{
+  "game": "skate-3",
+  "finalizedAt": "2026-10-18T14:30:54.873Z",
+  "bytes": 2520866196,
+  "files": [
+    {
+      "file": "config.json",
+      "bytes": 24,
+      "sha256": "680384952a5b0c537add004537d990dd2089a200709a0b50e664c1cb1f5a414a"
+    },
+    {
+      "file": "frontend.js",
+      "bytes": 44485,
+      "sha256": "e7af77babd829a1962f1a71f4d9ba1af07c514a9783cc08a7235e2baa1d2a051"
+    },
+    {
+      "file": "game-data.zip",
+      "bytes": 277572060,
+      "sha256": "11a8f321e8802475a326456ddf2e192dd4a397320414149b6fa016748e475796"
+    },
+    {
+      "file": "host.js",
+      "bytes": 41864,
+      "sha256": "302d3c3dadd35aea88a1bc135f11d67e0617c700dfae017ced993b298a23c45a"
+    },
+    {
+      "file": "index.html",
+      "bytes": 31972,
+      "sha256": "c98183fad298bb0d0354744dabfbd6eb46d4e08640545764f8d2f6d6c550c261"
+    },
+    {
+      "file": "main.js",
+      "bytes": 26588,
+      "sha256": "99cb152b2a6492c2e6e141d3b29d4c1283c4f5f3c0e9adbb7b3157d6355bef9a"
+    },
+    {
+      "file": "manifest.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "file": "mods-worker.js",
+      "bytes": 16632,
+      "sha256": "2d7d51b11343b00d3c82d226306b1238a95920e14b304e257b3dd1c7ab16a01d"
+    },
+    {
+      "file": "mods.js",
+      "bytes": 3033,
+      "sha256": "c9f52f972707cf31855a157d4dcdc3455e3d09878d60c08348437b9baf9977f7"
+    },
+    {
+      "file": "net.js",
+      "bytes": 2138,
+      "sha256": "654919d06d3918f25461846f44a629884c823f8449f4b517811ad53d67f52e39"
+    },
+    {
+      "file": "pack.js",
+      "bytes": 16101,
+      "sha256": "6c0ef5d3daa10695de47a8d26c421da8ea1ab951499c7be0272e08e6e0ca9faa"
+    },
+    {
+      "file": "pkg/skate3rust_bg.wasm",
+      "bytes": 61186862,
+      "sha256": "16a3dd696a17f0cba020d04a2c30c277ea866e69e3863f7b5227765ae859bedd"
+    },
+    {
+      "file": "pkg/skate3rust.js",
+      "bytes": 177551,
+      "sha256": "0083c9208846328a06666942ae4511bc2a3411dd639066816d36d863b2515510"
+    },
+    {
+      "file": "skate3-audio.zip",
+      "bytes": 69498353,
+      "sha256": "ee6a87a684170ba3d956fb94d534338e70e58d7bb3ba98c5643f38321a8f12af"
+    },
+    {
+      "file": "skate3-dropper.zip",
+      "bytes": 11859057,
+      "sha256": "466a06a3d5fb526759eed1b7bf9a465c5613a20e09c9fb4cc7c6acd6528ac167"
+    },
+    {
+      "file": "skate3-game-data-2.zip",
+      "bytes": 476347920,
+      "sha256": "658397a8845840e127acbc5dab7a6c6c73bd761a8be517a0c835ad464bb5633e"
+    },
+    {
+      "file": "skate3-game-data-3.zip",
+      "bytes": 440977933,
+      "sha256": "23c3d9df87e70f638401bdb5d5ea2ab606aa66bb361ae11d88c934ced58ad591"
+    },
+    {
+      "file": "skate3-game-data-4.zip",
+      "bytes": 146737228,
+      "sha256": "920681110e161a48db1c4d986561568d91e2238273b8023eb594a3be4aac025c"
+    },
+    {
+      "file": "skate3-game-data-5.zip",
+      "bytes": 386658881,
+      "sha256": "88032f4df92b6b3eb0d1d34d78656e6e19a1f6a5b481261f604be95510256011"
+    },
+    {
+      "file": "skate3-game-data-6.zip",
+      "bytes": 303542269,
+      "sha256": "2f2fdfda1ce2a04530df7b7f23c37cac6243afbfae2dbb72e690fdd53cff17a8"
+    },
+    {
+      "file": "skate3-game-data-7.zip",
+      "bytes": 318937012,
+      "sha256": "6fe013ad498f9a4584d0376742e5213a29687e90982cd942387e69efbe018a10"
+    },
+    {
+      "file": "skate3-ui.zip",
+      "bytes": 27180170,
+      "sha256": "c9662f5f0f5f0d472a2a4eecedb4076ea662e77eb6cd57478e8cfb8bf3b0c100"
+    },
+    {
+      "file": "SOURCE.json",
+      "bytes": 2753,
+      "sha256": "bb28b05c997df882ec36b4d52fbcbc0bab3dc2bc77d8808e56161c720cc5f674"
+    },
+    {
+      "file": "touch.js",
+      "bytes": 5306,
+      "sha256": "17f1c61bc3f555620bf958f7648ba94c50118e076b75d57147d5b86c7181de62"
+    }
+  ]
+}

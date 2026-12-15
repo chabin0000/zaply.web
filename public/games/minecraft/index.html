@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Minecraft · ZAPLY</title>
+  <link rel="stylesheet" href="./launcher.css">
+  <script src="./launcher.js" defer></script>
+</head>
+<body>
+  <section id="launcher" class="launcher">
+    <div class="grass-block" aria-hidden="true"><span></span></div>
+    <p class="eyebrow">PLAY IN YOUR BROWSER</p>
+    <h1>MINECRAFT <span>1.12.2</span></h1>
+    <p class="intro">블록 하나에서 시작하는 나만의 세계.</p>
+    <div class="actions"><button id="play" type="button">게임 시작</button><button id="compatibility" class="secondary" type="button">호환 모드</button></div>
+    <p id="status" role="status">서바이벌 · 크리에이티브 · 브라우저에 월드 저장</p>
+    <p class="save-note">월드는 이 브라우저에 저장됩니다. 다른 기기로 옮기거나 브라우저 데이터를 지우기 전에는 게임 안에서 월드를 내보내세요.</p>
+    <details><summary>조작 방법</summary><p>WASD 이동 · 마우스 시점 · Space 점프 · E 가방<br>왼쪽 클릭 파괴 · 오른쪽 클릭 설치 · Esc 일시정지</p></details>
+    <p class="credit">Eaglercraft 1.12.2 u3 · Mojang/Microsoft의 공식 웹 제품이 아닙니다.</p>
+  </section>
+  <iframe id="engine" title="Minecraft 1.12.2" allow="autoplay; fullscreen; gamepad" sandbox="allow-scripts allow-same-origin allow-pointer-lock allow-downloads" allowfullscreen hidden></iframe>
+  <button id="change-engine" type="button" hidden>실행 방식 변경</button>
+</body>
+</html>

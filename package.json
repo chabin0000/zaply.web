@@ -1,0 +1,26 @@
+{
+  "name": "zaply-phase-1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "node --check src/app.js && node --check worker/src/index.js",
+    "deploy:worker": "node scripts/prepare-minecraft-chromebook.mjs && node scripts/build-recovery-assets.mjs && wrangler deploy --config worker/wrangler.jsonc",
+    "deploy:hosting": "firebase deploy --only hosting:zaplyhub",
+    "gas:validate": "node scripts/validate-gas.mjs",
+    "gas:build": "node scripts/build.mjs && node scripts/build-gas.mjs",
+    "gas:create": "npx --yes @google/clasp create --type webapp --title ZAPLY --rootDir gas",
+    "gas:push": "npx --yes @google/clasp push --force",
+    "gas:deploy": "npx --yes @google/clasp deploy --description ZAPLY"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "stockfish": "18.0.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.9",
+    "firebase-tools": "^15.28.1",
+    "wrangler": "^4.125.0"
+  }
+}
